@@ -37,7 +37,7 @@ Everything between the markers is generated. Don't edit it by hand.
 
 <!-- radar:listings:start -->
 
-_Updated Sunday 29 November, 08:29 Eastern &middot; 199/201 sources healthy &middot; last 14 days, newest first._
+_Updated Sunday 29 November, 17:45 Eastern &middot; 199/201 sources healthy &middot; last 14 days, newest first._
 
 ### 🤖 AI/ML &middot; 22 roles &middot; last 14 days
 
@@ -66,7 +66,7 @@ _Updated Sunday 29 November, 08:29 Eastern &middot; 199/201 sources healthy &mid
 | [Applied Machine Learning Engineer Intern, Summer](https://www.shopify.com/careers/applied-machine-learning-engineering-internships-summer-2027_1d6b9bb9-a132-4ad9-b33f-3e55d2cfc536) | Shopify | **Ottawa / Toronto** | Montreal, Canada, Toronto, Canada, Ottawa, Canada | Summer 2027 | 13 days ago |
 | [Intern, AI Value Creation Office](https://brookfield.wd5.myworkdayjobs.com/en-US/brookfieldprivate/job/Toronto-Ontario/Intern--AI-Value-Creation-Office_R2048790) | Brookfield | **Toronto** | Toronto, Ontario | - | date unknown |
 
-### 💻 Software &amp; tech &middot; 67 roles &middot; last 14 days
+### 💻 Software &amp; tech &middot; 66 roles &middot; last 14 days
 
 | Role | Company | City | Location | Term | Posted |
 |---|---|---|---|---|---|
@@ -90,7 +90,6 @@ _Updated Sunday 29 November, 08:29 Eastern &middot; 199/201 sources healthy &mid
 | [Software Engineering - New Grad](https://ciena.wd5.myworkdayjobs.com/en-US/Careers/job/Ottawa/Software-Engineering---New-Grad_R032171) | Ciena | **Ottawa** | Ottawa | - | 5 days ago |
 | [Software Developer Intern (May 2027 12 Months)](https://soti.wd3.myworkdayjobs.com/en-US/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--May-2027-12-Months-_R10703-2) | SOTI | **Toronto** | Mississauga, Canada – Meadowvale Office (HQ) | Summer 2027 | 6 days ago |
 | [Graphics Hardware Validation Undergraduate Engineering Intern](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Canada-Toronto/Graphics-Hardware-Validation-Undergraduate-Engineering-Intern_JR0287535) | Intel | **Toronto** | Canada, Toronto | - | 6 days ago |
-| [Student, Mobile Device Support Analyst (Winter 2027 - Summer 2027)](https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/North-York-Ontario/Student--Mobile-Device-Support-Analyst--Winter-2027---Summer-2027-_JR00130144) | Sun Life | **Toronto** | North York, Ontario | Summer 2027 | 6 days ago |
 | [Optical Engineer - New Grad](https://ciena.wd5.myworkdayjobs.com/en-US/Careers/job/Ottawa/Optical-Engineer---New-Grad_R032146) | Ciena | **Ottawa** | Ottawa | - | 6 days ago |
 | [Systems Build Intern - Waterloo University](https://job-boards.greenhouse.io/brave/jobs/8412598) | Brave | **Canada** | Canada | - | 6 days ago |
 | [Software Development Intern - Waterloo University - Web3 Core](https://job-boards.greenhouse.io/brave/jobs/8412532) | Brave | **Canada** | Canada | - | 6 days ago |
@@ -259,7 +258,7 @@ _Updated Sunday 29 November, 08:29 Eastern &middot; 199/201 sources healthy &mid
 | Alstom \[successfactors\] | 129 | ok |
 | Altera \[workday\] | 181 | ok |
 | Amazon \[amazon\] | 156 | ok |
-| American Express \[oracle\] | 212 | ok |
+| American Express \[oracle\] | 207 | ok |
 | Analog Devices \[workday\] | 6 | ok |
 | Anthropic \[greenhouse\] | 634 | ok |
 | Aon \[jibe\] | 39 | ok |
@@ -268,7 +267,7 @@ _Updated Sunday 29 November, 08:29 Eastern &middot; 199/201 sources healthy &mid
 | AtkinsRéalis \[workday\] | 492 | ok |
 | Autodesk \[workday:uni\] | - | **empty** |
 | Autodesk \[workday\] | 6 | ok |
-| BDO Canada \[workday\] | 207 | ok |
+| BDO Canada \[workday\] | 206 | ok |
 | BGIS \[oracle\] | 265 | ok |
 | BMO \[workday\] | 396 | ok |
 | Bank of Montreal \[workday:Privileged\] | 38 | ok |
@@ -283,8 +282,8 @@ _Updated Sunday 29 November, 08:29 Eastern &middot; 199/201 sources healthy &mid
 | Brookfield \[workday\] | 8 | ok |
 | CIBC \[workday:campus\] | 9 | ok |
 | CIBC \[workday\] | 364 | ok |
-| Canadian-Tech-Internships-2027 \[tracker\] | 208 | ok |
-| Capital One \[workday\] | 537 | ok |
+| Canadian-Tech-Internships-2027 \[tracker\] | 205 | ok |
+| Capital One \[workday\] | 538 | ok |
 | Celestica \[successfactors\] | 77 | ok |
 | Cerebras \[ashby\] | 134 | ok |
 | Ciena \[workday\] | 92 | ok |
@@ -292,7 +291,7 @@ _Updated Sunday 29 November, 08:29 Eastern &middot; 199/201 sources healthy &mid
 | Cisco \[workday\] | 483 | ok |
 | Clearco \[ashby\] | 5 | ok |
 | Clutch Canada \[greenhouse\] | 85 | ok |
-| Cohere \[ashby\] | 121 | ok |
+| Cohere \[ashby\] | 122 | ok |
 | Coinbase \[greenhouse\] | 257 | ok |
 | Confluent \[ashby\] | - | **empty** |
 | D2L \[greenhouse\] | 29 | ok |
@@ -302,7 +301,7 @@ _Updated Sunday 29 November, 08:29 Eastern &middot; 199/201 sources healthy &mid
 | DoorDash \[greenhouse\] | 41 | ok |
 | Dropbox \[greenhouse\] | 51 | ok |
 | EUNA Solutions \[bamboohr\] | 51 | ok |
-| Elastic \[greenhouse\] | 376 | ok |
+| Elastic \[greenhouse\] | 375 | ok |
 | Entrust \[workday\] | 7 | ok |
 | Equitable Bank \[lever\] | 75 | ok |
 | Ericsson \[eightfold\] | 22 | ok |
@@ -333,7 +332,7 @@ _Updated Sunday 29 November, 08:29 Eastern &middot; 199/201 sources healthy &mid
 | KPMG \[jibe\] | 125 | ok |
 | Kensington \[greenhouse\] | 23 | ok |
 | Kepler Communications \[lever\] | 12 | ok |
-| Kinaxis \[icims\] | 99 | ok |
+| Kinaxis \[icims\] | 98 | ok |
 | Kinaxis \[jibe\] | 75 | ok |
 | Kindred AI \[ashby\] | 6 | ok |
 | Klue \[ashby\] | 7 | ok |
@@ -360,14 +359,14 @@ _Updated Sunday 29 November, 08:29 Eastern &middot; 199/201 sources healthy &mid
 | Multimatic \[workday\] | 55 | ok |
 | NAV CANADA \[workday\] | 30 | ok |
 | Neo Financial \[ashby\] | 59 | ok |
-| New-Grad-Positions \[tracker\] | 3166 | ok |
+| New-Grad-Positions \[tracker\] | 3165 | ok |
 | Nokia \[oracle\] | 24 | ok |
 | Nuclear Promise X \[ashby\] | 17 | ok |
-| Nvidia \[workday\] | 864 | ok |
+| Nvidia \[workday\] | 16 | ok |
 | OLG \[workday\] | 1 | ok |
 | Okta \[greenhouse\] | 360 | ok |
 | Ontario Power Generation \[html\] | 15 | ok |
-| OpenAI \[ashby\] | 876 | ok |
+| OpenAI \[ashby\] | 877 | ok |
 | PagerDuty \[greenhouse\] | 49 | ok |
 | Picton Mahoney Asset Management \[bamboohr\] | 22 | ok |
 | Pinterest \[greenhouse\] | 164 | ok |
@@ -389,10 +388,10 @@ _Updated Sunday 29 November, 08:29 Eastern &middot; 199/201 sources healthy &mid
 | Rogers \[successfactors\] | 102 | ok |
 | Royal Bank of Canada \[workday:ExternalPrivatePostingStudents\] | 18 | ok |
 | Royal Bank of Canada \[workday:rbcglobal1\] | 456 | ok |
-| Royal Bank of Canada \[workday\] | 35 | ok |
+| Royal Bank of Canada \[workday\] | 34 | ok |
 | Ryan \[workday\] | 22 | ok |
 | SOTI \[workday\] | 21 | ok |
-| Samsara \[greenhouse\] | 317 | ok |
+| Samsara \[greenhouse\] | 311 | ok |
 | Sanofi \[workday\] | 18 | ok |
 | Saputo \[workday\] | 147 | ok |
 | Scale AI \[greenhouse\] | 158 | ok |
@@ -411,14 +410,14 @@ _Updated Sunday 29 November, 08:29 Eastern &middot; 199/201 sources healthy &mid
 | StackAdapt \[greenhouse\] | 72 | ok |
 | Stantec \[oracle\] | 271 | ok |
 | Stripe \[greenhouse\] | 771 | ok |
-| Summer2027-Internships \[tracker\] | 5304 | ok |
+| Summer2027-Internships \[tracker\] | 5293 | ok |
 | Sun Life \[workday:Campus\] | 5 | ok |
 | Sun Life \[workday\] | 118 | ok |
 | Super.com \[ashby\] | 13 | ok |
 | TD \[workday\] | 568 | ok |
 | TELUS \[successfactors:co-op\] | - | **empty** |
 | TELUS \[successfactors\] | 12 | ok |
-| TMX Group \[workday\] | 97 | ok |
+| TMX Group \[workday\] | 96 | ok |
 | Tailscale \[greenhouse\] | 87 | ok |
 | Telus Digital \[ashby\] | 54 | ok |
 | Tenstorrent \[greenhouse:tenstorrentuniversity\] | 12 | ok |
@@ -431,7 +430,7 @@ _Updated Sunday 29 November, 08:29 Eastern &middot; 199/201 sources healthy &mid
 | Varian \[workday\] | 18 | ok |
 | Veeda AI \[ashby\] | 11 | ok |
 | W.W. Grainger \[successfactors\] | 13 | ok |
-| WTW \[oracle\] | 362 | ok |
+| WTW \[oracle\] | 361 | ok |
 | Waabi \[lever\] | 80 | ok |
 | Wattpad \[lever\] | 18 | ok |
 | Wealthsimple \[ashby\] | 36 | ok |
@@ -441,8 +440,8 @@ _Updated Sunday 29 November, 08:29 Eastern &middot; 199/201 sources healthy &mid
 | Zurich Insurance \[successfactors\] | 27 | ok |
 | ecobee \[html\] | 26 | ok |
 | exacare ai \[rippling\] | 32 | ok |
-| speedyapply-AI-2027 \[tracker\] | 858 | ok |
-| speedyapply-SWE-2027 \[tracker\] | 839 | ok |
+| speedyapply-AI-2027 \[tracker\] | 854 | ok |
+| speedyapply-SWE-2027 \[tracker\] | 832 | ok |
 | vansh-Summer2027 \[tracker\] | 2488 | ok |
 | zapply-Internships-2027 \[tracker\] | 600 | ok |
 
