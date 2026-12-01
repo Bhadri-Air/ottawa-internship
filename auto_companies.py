@@ -47,6 +47,7 @@ AUTO_COMPANIES: list[dict] = [
     {'name': 'Method', 'platform': 'greenhouse', 'token': 'method', 'ai_native': False},
     {'name': 'Multimatic', 'platform': 'workday', 'token': 'https://multimatic.wd10.myworkdayjobs.com/wday/cxs/multimatic/MMEC/jobs', 'ai_native': False},
     {'name': 'Nuclear Promise X', 'platform': 'ashby', 'token': 'NPX', 'ai_native': False},
+    {'name': 'OLG', 'platform': 'workday', 'token': 'https://olg.wd3.myworkdayjobs.com/wday/cxs/olg/Careers-Students/jobs', 'ai_native': False},
     {'name': 'Q-Block Computing', 'platform': 'breezy', 'token': 'q-block-computing', 'ai_native': False},
     {'name': 'Quora', 'platform': 'ashby', 'token': 'quora', 'ai_native': False},
     {'name': 'Ryan', 'platform': 'workday', 'token': 'https://ryan.wd1.myworkdayjobs.com/wday/cxs/ryan/RyanCareers/jobs', 'ai_native': False},
