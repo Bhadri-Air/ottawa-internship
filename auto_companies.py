@@ -24,7 +24,7 @@ AUTO_COMPANIES: list[dict] = [
     {'name': 'BitGo', 'platform': 'greenhouse', 'token': 'bitgowinter2027', 'ai_native': False},
     {'name': 'Brave', 'platform': 'greenhouse', 'token': 'brave', 'ai_native': False},
     {'name': 'Bree', 'platform': 'ashby', 'token': 'bree', 'ai_native': False},
-    {'name': 'Brookfield', 'platform': 'workday', 'token': 'https://brookfield.wd5.myworkdayjobs.com/wday/cxs/brookfield/brookfieldprivate/jobs', 'ai_native': False},
+    {'name': 'Celestica', 'platform': 'successfactors', 'token': 'https://careers.celestica.com/search/?q=&locationsearch=Ontario', 'ai_native': False},
     {'name': 'DoorDash', 'platform': 'greenhouse', 'token': 'doordashcanada', 'ai_native': False},
     {'name': 'Eaton', 'platform': 'eightfold', 'token': 'eaton.eightfold.ai|eaton.com', 'ai_native': False},
     {'name': 'EUNA Solutions', 'platform': 'bamboohr', 'token': 'euna', 'ai_native': False},
