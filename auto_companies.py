@@ -57,7 +57,6 @@ AUTO_COMPANIES: list[dict] = [
     {'name': 'SiTime', 'platform': 'greenhouse', 'token': 'sitimecorporation', 'ai_native': False},
     {'name': 'SOTI', 'platform': 'workday', 'token': 'https://soti.wd3.myworkdayjobs.com/wday/cxs/soti/SOTI-Next-Gen/jobs', 'ai_native': False},
     {'name': 'Spaceium', 'platform': 'greenhouse', 'token': 'spaceium', 'ai_native': False},
-    {'name': 'Super.com', 'platform': 'ashby', 'token': 'super.com', 'ai_native': False},
     {'name': 'TMX Group', 'platform': 'workday', 'token': 'https://tmx.wd3.myworkdayjobs.com/wday/cxs/tmx/TMX_Careers/jobs', 'ai_native': False},
     {'name': 'Varian', 'platform': 'workday', 'token': 'https://onehealthineers.wd3.myworkdayjobs.com/wday/cxs/onehealthineers/SHSJB/jobs', 'ai_native': False},
     {'name': 'Veeda AI', 'platform': 'ashby', 'token': 'veeda-ai', 'ai_native': False},
