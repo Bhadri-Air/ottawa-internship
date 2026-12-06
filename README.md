@@ -37,7 +37,7 @@ Everything between the markers is generated. Don't edit it by hand.
 
 <!-- radar:listings:start -->
 
-_Updated Saturday 05 December, 12:19 Eastern &middot; 205/207 sources healthy &middot; last 14 days, newest first._
+_Updated Saturday 05 December, 20:48 Eastern &middot; 204/207 sources healthy &middot; last 14 days, newest first._
 
 ### 🤖 AI/ML &middot; 23 roles &middot; last 14 days
 
@@ -272,6 +272,7 @@ _Updated Saturday 05 December, 12:19 Eastern &middot; 205/207 sources healthy &m
 |---|---|---|
 | Bird Construction \[workday\] | 164 | **FAIL** JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
 | Real Ventures \[getro\] | 963 | **FAIL** ConnectionError: HTTPSConnectionPool(host='jobs.realventures.com', port=443): Max retries |
+| TD \[workday\] | 566 | **FAIL** HTTPError: HTTP 429 for https://td.wd3.myworkdayjobs.com/wday/cxs/td/TD\_Bank\_Careers/jobs |
 | 1Password \[ashby\] | 72 | ok |
 | AB InBev \[workday\] | 65 | ok |
 | AMD \[jibe\] | 78 | ok |
@@ -279,15 +280,15 @@ _Updated Saturday 05 December, 12:19 Eastern &middot; 205/207 sources healthy &m
 | Accenture \[workday\] | 146 | ok |
 | Ada \[greenhouse\] | 7 | ok |
 | Aerospace Corporation \[oracle\] | 407 | ok |
-| Affirm \[greenhouse\] | 225 | ok |
+| Affirm \[greenhouse\] | 226 | ok |
 | Airbnb \[greenhouse\] | 191 | ok |
 | Alexion \[workday\] | 121 | ok |
 | Alstom \[successfactors\] | 129 | ok |
 | Altera \[workday\] | 177 | ok |
 | Amazon \[amazon\] | 146 | ok |
-| American Express \[oracle\] | 212 | ok |
+| American Express \[oracle\] | 210 | ok |
 | Analog Devices \[workday\] | 5 | ok |
-| Anthropic \[greenhouse\] | 668 | ok |
+| Anthropic \[greenhouse\] | 667 | ok |
 | Aon \[jibe\] | 37 | ok |
 | Aptiv \[workday\] | 42 | ok |
 | Astera Labs \[greenhouse\] | 72 | ok |
@@ -307,13 +308,13 @@ _Updated Saturday 05 December, 12:19 Eastern &middot; 205/207 sources healthy &m
 | Bree \[ashby\] | 10 | ok |
 | Brookfield \[workday\] | 6 | ok |
 | CIBC \[workday:campus\] | 10 | ok |
-| CIBC \[workday\] | 351 | ok |
+| CIBC \[workday\] | 354 | ok |
 | Canadian-Tech-Internships-2027 \[tracker\] | 217 | ok |
 | Capital One \[workday\] | 537 | ok |
 | Celestica \[successfactors\] | 75 | ok |
 | Cerebras \[ashby\] | 111 | ok |
 | Ciena \[workday\] | 84 | ok |
-| Cisco \[html\] | 47 | ok |
+| Cisco \[html\] | 46 | ok |
 | Cisco \[workday\] | 483 | ok |
 | Clearco \[ashby\] | 4 | ok |
 | Clutch Canada \[greenhouse\] | 84 | ok |
@@ -342,7 +343,7 @@ _Updated Saturday 05 December, 12:19 Eastern &middot; 205/207 sources healthy &m
 | Georgian Partners Growth \[ashby\] | 3 | ok |
 | Geotab \[greenhouse\] | 57 | ok |
 | GitLab \[greenhouse\] | 231 | ok |
-| Golden Ventures \[consider\] | 571 | ok |
+| Golden Ventures \[consider\] | 554 | ok |
 | Hitachi Energy \[workday\] | 141 | ok |
 | Hitachi \[workday\] | 140 | ok |
 | Honeywell Aerospace \[oracle\] | 407 | ok |
@@ -353,7 +354,7 @@ _Updated Saturday 05 December, 12:19 Eastern &middot; 205/207 sources healthy &m
 | Ideogram \[ashby\] | 2 | ok |
 | Inovia \[getro\] | 389 | ok |
 | Instacart \[greenhouse\] | 104 | ok |
-| Intel \[workday\] | 626 | ok |
+| Intel \[workday\] | 632 | ok |
 | Intercept \[bamboohr\] | 9 | ok |
 | Jobber \[ashby\] | 39 | ok |
 | KPMG \[jibe\] | 122 | ok |
@@ -367,7 +368,7 @@ _Updated Saturday 05 December, 12:19 Eastern &middot; 205/207 sources healthy &m
 | Klue \[ashby\] | 7 | ok |
 | L3Harris Technologies \[successfactors\] | 71 | ok |
 | Lightmatter \[greenhouse\] | 83 | ok |
-| Loblaw Companies \[workday\] | 638 | ok |
+| Loblaw Companies \[workday\] | 634 | ok |
 | Loblaw Digital \[smartrecruiters\] | 4 | ok |
 | Loopio \[ashby\] | 10 | ok |
 | Lumentum \[workday\] | 274 | ok |
@@ -388,7 +389,7 @@ _Updated Saturday 05 December, 12:19 Eastern &middot; 205/207 sources healthy &m
 | Multimatic \[workday\] | 51 | ok |
 | NAV CANADA \[workday\] | 30 | ok |
 | Neo Financial \[ashby\] | 57 | ok |
-| New-Grad-Positions \[tracker\] | 3107 | ok |
+| New-Grad-Positions \[tracker\] | 3105 | ok |
 | Nokia \[oracle\] | 21 | ok |
 | Nuclear Promise X \[ashby\] | 22 | ok |
 | Nvidia \[workday\] | 18 | ok |
@@ -410,7 +411,7 @@ _Updated Saturday 05 December, 12:19 Eastern &middot; 205/207 sources healthy &m
 | Reddit \[greenhouse\] | 171 | ok |
 | Revvity \[workday\] | 1 | ok |
 | Rivian and Volkswagen Group Technologies \[ashby\] | 168 | ok |
-| Robinhood \[greenhouse\] | 181 | ok |
+| Robinhood \[greenhouse\] | 179 | ok |
 | Rockwell Automation \[workday:External\_Rockwell\_Automation\] | 30 | ok |
 | Rockwell Automation \[workday\] | 6 | ok |
 | Rodan Energy Solutions \[jazzhr\] | 17 | ok |
@@ -426,8 +427,8 @@ _Updated Saturday 05 December, 12:19 Eastern &middot; 205/207 sources healthy &m
 | Sanofi \[workday\] | 18 | ok |
 | Saputo \[workday\] | 139 | ok |
 | Scale AI \[greenhouse\] | 160 | ok |
-| Scotiabank \[successfactors:co-op\] | 6 | ok |
-| Scotiabank \[successfactors\] | 7 | ok |
+| Scotiabank \[successfactors:co-op\] | 3 | ok |
+| Scotiabank \[successfactors\] | 4 | ok |
 | Semtech \[workday\] | 29 | ok |
 | ServiceNow \[smartrecruiters\] | 26 | ok |
 | Shakepay \[greenhouse\] | 6 | ok |
@@ -441,11 +442,10 @@ _Updated Saturday 05 December, 12:19 Eastern &middot; 205/207 sources healthy &m
 | StackAdapt \[greenhouse\] | 75 | ok |
 | Stantec \[oracle\] | 271 | ok |
 | Stripe \[greenhouse\] | 750 | ok |
-| Summer2027-Internships \[tracker\] | 5079 | ok |
+| Summer2027-Internships \[tracker\] | 5073 | ok |
 | Sun Life \[workday:Campus\] | 1 | ok |
 | Sun Life \[workday\] | 93 | ok |
 | Super.com \[ashby\] | 12 | ok |
-| TD \[workday\] | 566 | ok |
 | TELUS \[successfactors:co-op\] | - | **empty** |
 | TELUS \[successfactors\] | 11 | ok |
 | TMX Group \[workday\] | 90 | ok |
@@ -456,13 +456,13 @@ _Updated Saturday 05 December, 12:19 Eastern &middot; 205/207 sources healthy &m
 | Thinkific \[ashby\] | 3 | ok |
 | Thomson Reuters \[workday\] | 18 | ok |
 | Trimble \[workday\] | 4 | ok |
-| Twilio \[greenhouse\] | 102 | ok |
+| Twilio \[greenhouse\] | 103 | ok |
 | Ubisoft \[smartrecruiters\] | 92 | ok |
 | Varian \[workday\] | 19 | ok |
 | Vector Institute \[html\] | 31 | ok |
 | Veeda AI \[ashby\] | 13 | ok |
 | W.W. Grainger \[successfactors\] | 13 | ok |
-| WTW \[oracle\] | 351 | ok |
+| WTW \[oracle\] | 356 | ok |
 | Waabi \[lever\] | 73 | ok |
 | Wattpad \[lever\] | 17 | ok |
 | Wealthsimple \[ashby\] | 31 | ok |
@@ -473,12 +473,12 @@ _Updated Saturday 05 December, 12:19 Eastern &middot; 205/207 sources healthy &m
 | Zynga \[greenhouse\] | 10 | ok |
 | ecobee \[html\] | 26 | ok |
 | exacare ai \[rippling\] | 32 | ok |
-| speedyapply-AI-2027 \[tracker\] | 834 | ok |
-| speedyapply-SWE-2027 \[tracker\] | 775 | ok |
-| vansh-Summer2027 \[tracker\] | 2597 | ok |
+| speedyapply-AI-2027 \[tracker\] | 829 | ok |
+| speedyapply-SWE-2027 \[tracker\] | 765 | ok |
+| vansh-Summer2027 \[tracker\] | 2606 | ok |
 | zapply-Internships-2027 \[tracker\] | 600 | ok |
 
-_Plus 238 boards discovered from Canadian postings: 238 ok, 49 promoted, 173 demoted._
+_Plus 238 boards discovered from Canadian postings: 238 ok, 48 promoted, 176 demoted._
 
 <!-- radar:listings:end -->
 
