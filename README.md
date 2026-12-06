@@ -37,7 +37,7 @@ Everything between the markers is generated. Don't edit it by hand.
 
 <!-- radar:listings:start -->
 
-_Updated Sunday 06 December, 08:35 Eastern &middot; 204/207 sources healthy &middot; last 14 days, newest first._
+_Updated Sunday 06 December, 17:52 Eastern &middot; 204/207 sources healthy &middot; last 14 days, newest first._
 
 ### 🤖 AI/ML &middot; 23 roles &middot; last 14 days
 
@@ -286,9 +286,9 @@ _Updated Sunday 06 December, 08:35 Eastern &middot; 204/207 sources healthy &mid
 | Alstom \[successfactors\] | 129 | ok |
 | Altera \[workday\] | 177 | ok |
 | Amazon \[amazon\] | 147 | ok |
-| American Express \[oracle\] | 210 | ok |
+| American Express \[oracle\] | 206 | ok |
 | Analog Devices \[workday\] | 5 | ok |
-| Anthropic \[greenhouse\] | 667 | ok |
+| Anthropic \[greenhouse\] | 666 | ok |
 | Aon \[jibe\] | 37 | ok |
 | Aptiv \[workday\] | 42 | ok |
 | Astera Labs \[greenhouse\] | 72 | ok |
@@ -297,8 +297,8 @@ _Updated Sunday 06 December, 08:35 Eastern &middot; 204/207 sources healthy &mid
 | Autodesk \[workday\] | 6 | ok |
 | BDO Canada \[workday\] | 214 | ok |
 | BGIS \[oracle\] | 262 | ok |
-| BMO \[workday\] | 414 | ok |
-| Bank of Montreal \[workday:Privileged\] | 72 | ok |
+| BMO \[workday\] | 416 | ok |
+| Bank of Montreal \[workday:Privileged\] | 73 | ok |
 | Bank of Montreal \[workday\] | 7 | ok |
 | BenchSci \[lever\] | - | **empty** |
 | BiblioCommons \[workday\] | 4 | ok |
@@ -322,7 +322,7 @@ _Updated Sunday 06 December, 08:35 Eastern &middot; 204/207 sources healthy &mid
 | Coinbase \[greenhouse\] | 259 | ok |
 | Confluent \[ashby\] | - | **empty** |
 | D2L \[greenhouse\] | 26 | ok |
-| Databricks \[greenhouse\] | 846 | ok |
+| Databricks \[greenhouse\] | 845 | ok |
 | Deep Genomics \[lever\] | - | **empty** |
 | Definity Financial \[oracle\] | 35 | ok |
 | DoorDash \[greenhouse\] | 41 | ok |
@@ -343,7 +343,7 @@ _Updated Sunday 06 December, 08:35 Eastern &middot; 204/207 sources healthy &mid
 | Georgian Partners Growth \[ashby\] | 3 | ok |
 | Geotab \[greenhouse\] | 57 | ok |
 | GitLab \[greenhouse\] | 231 | ok |
-| Golden Ventures \[consider\] | 569 | ok |
+| Golden Ventures \[consider\] | 566 | ok |
 | Hitachi Energy \[workday\] | 141 | ok |
 | Hitachi \[workday\] | 140 | ok |
 | Honeywell Aerospace \[oracle\] | 407 | ok |
@@ -354,10 +354,10 @@ _Updated Sunday 06 December, 08:35 Eastern &middot; 204/207 sources healthy &mid
 | Ideogram \[ashby\] | 2 | ok |
 | Inovia \[getro\] | 389 | ok |
 | Instacart \[greenhouse\] | 104 | ok |
-| Intel \[workday\] | 631 | ok |
+| Intel \[workday\] | 632 | ok |
 | Intercept \[bamboohr\] | 9 | ok |
 | Jobber \[ashby\] | 39 | ok |
-| KPMG \[jibe\] | 122 | ok |
+| KPMG \[jibe\] | 121 | ok |
 | Kawartha Dairy \[bamboohr\] | 21 | ok |
 | Kensington \[greenhouse\] | 21 | ok |
 | Kepler Communications \[lever\] | 12 | ok |
@@ -368,10 +368,10 @@ _Updated Sunday 06 December, 08:35 Eastern &middot; 204/207 sources healthy &mid
 | Klue \[ashby\] | 7 | ok |
 | L3Harris Technologies \[successfactors\] | 71 | ok |
 | Lightmatter \[greenhouse\] | 83 | ok |
-| Loblaw Companies \[workday\] | 634 | ok |
+| Loblaw Companies \[workday\] | 637 | ok |
 | Loblaw Digital \[smartrecruiters\] | 4 | ok |
 | Loopio \[ashby\] | 10 | ok |
-| Lumentum \[workday\] | 274 | ok |
+| Lumentum \[workday\] | 276 | ok |
 | Lyft \[greenhouse\] | 147 | ok |
 | Mackenzie Investments \[icims\] | 22 | ok |
 | Magna \[workday\] | 190 | ok |
@@ -389,7 +389,7 @@ _Updated Sunday 06 December, 08:35 Eastern &middot; 204/207 sources healthy &mid
 | Multimatic \[workday\] | 51 | ok |
 | NAV CANADA \[workday\] | 30 | ok |
 | Neo Financial \[ashby\] | 57 | ok |
-| New-Grad-Positions \[tracker\] | 3103 | ok |
+| New-Grad-Positions \[tracker\] | 3100 | ok |
 | Nokia \[oracle\] | 21 | ok |
 | Nuclear Promise X \[ashby\] | 22 | ok |
 | Nvidia \[workday\] | 18 | ok |
@@ -418,12 +418,12 @@ _Updated Sunday 06 December, 08:35 Eastern &middot; 204/207 sources healthy &mid
 | Rogers \[successfactors:co-op\] | - | **empty** |
 | Rogers \[successfactors\] | 101 | ok |
 | Royal Bank of Canada \[workday:ExternalPrivatePostingStudents\] | 19 | ok |
-| Royal Bank of Canada \[workday:rbcglobal1\] | 461 | ok |
+| Royal Bank of Canada \[workday:rbcglobal1\] | 462 | ok |
 | Royal Bank of Canada \[workday\] | 41 | ok |
 | Ryan \[workday\] | 19 | ok |
 | S&amp;P Global \[workday\] | 18 | ok |
 | SOTI \[workday\] | 21 | ok |
-| Samsara \[greenhouse\] | 292 | ok |
+| Samsara \[greenhouse\] | 299 | ok |
 | Sanofi \[workday\] | 18 | ok |
 | Saputo \[workday\] | 139 | ok |
 | Scale AI \[greenhouse\] | 160 | ok |
@@ -439,10 +439,10 @@ _Updated Sunday 06 December, 08:35 Eastern &middot; 204/207 sources healthy &mid
 | Snowflake \[ashby\] | 399 | ok |
 | Solink \[ashby\] | 24 | ok |
 | Spaceium \[greenhouse\] | 11 | ok |
-| StackAdapt \[greenhouse\] | 75 | ok |
+| StackAdapt \[greenhouse\] | 78 | ok |
 | Stantec \[oracle\] | 271 | ok |
 | Stripe \[greenhouse\] | 750 | ok |
-| Summer2027-Internships \[tracker\] | 5137 | ok |
+| Summer2027-Internships \[tracker\] | 5129 | ok |
 | Sun Life \[workday:Campus\] | 1 | ok |
 | Sun Life \[workday\] | 90 | ok |
 | Super.com \[ashby\] | 12 | ok |
@@ -462,7 +462,7 @@ _Updated Sunday 06 December, 08:35 Eastern &middot; 204/207 sources healthy &mid
 | Varian \[workday\] | 19 | ok |
 | Veeda AI \[ashby\] | 13 | ok |
 | W.W. Grainger \[successfactors\] | 13 | ok |
-| WTW \[oracle\] | 356 | ok |
+| WTW \[oracle\] | 357 | ok |
 | Waabi \[lever\] | 73 | ok |
 | Wattpad \[lever\] | 17 | ok |
 | Wealthsimple \[ashby\] | 31 | ok |
@@ -473,12 +473,12 @@ _Updated Sunday 06 December, 08:35 Eastern &middot; 204/207 sources healthy &mid
 | Zynga \[greenhouse\] | 10 | ok |
 | ecobee \[html\] | 26 | ok |
 | exacare ai \[rippling\] | 32 | ok |
-| speedyapply-AI-2027 \[tracker\] | 829 | ok |
-| speedyapply-SWE-2027 \[tracker\] | 765 | ok |
-| vansh-Summer2027 \[tracker\] | 2612 | ok |
+| speedyapply-AI-2027 \[tracker\] | 825 | ok |
+| speedyapply-SWE-2027 \[tracker\] | 763 | ok |
+| vansh-Summer2027 \[tracker\] | 2617 | ok |
 | zapply-Internships-2027 \[tracker\] | 600 | ok |
 
-_Plus 239 boards discovered from Canadian postings: 239 ok, 48 promoted, 176 demoted._
+_Plus 239 boards discovered from Canadian postings: 239 ok, 48 promoted, 177 demoted._
 
 <!-- radar:listings:end -->
 
