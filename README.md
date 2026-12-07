@@ -37,7 +37,7 @@ Everything between the markers is generated. Don't edit it by hand.
 
 <!-- radar:listings:start -->
 
-_Updated Monday 07 December, 03:14 Eastern &middot; 205/207 sources healthy &middot; last 14 days, newest first._
+_Updated Monday 07 December, 16:59 Eastern &middot; 204/207 sources healthy &middot; last 14 days, newest first._
 
 ### 🤖 AI/ML &middot; 22 roles &middot; last 14 days
 
@@ -66,10 +66,11 @@ _Updated Monday 07 December, 03:14 Eastern &middot; 205/207 sources healthy &mid
 | [Software Development - Co-op Student](https://myview.wd3.myworkdayjobs.com/en-US/paradox_careers/job/500-Lake-Shore-Blvd-W-Toronto-ON/Software-Development---Co-op-Student_R2000695577) <br><sub>AI in description: machine learning, data science, generative AI, ML engineering</sub> | Loblaw Companies | **Toronto** | 500 Lake Shore Blvd W, Toronto, ON | - | 14 days ago |
 | [Intern, AI Value Creation Office](https://brookfield.wd5.myworkdayjobs.com/en-US/brookfieldprivate/job/Toronto-Ontario/Intern--AI-Value-Creation-Office_R2048790) | Brookfield | **Toronto** | Toronto, Ontario | - | date unknown |
 
-### 💻 Software &amp; tech &middot; 62 roles &middot; last 14 days
+### 💻 Software &amp; tech &middot; 60 roles &middot; last 14 days
 
 | Role | Company | City | Location | Term | Posted |
 |---|---|---|---|---|---|
+| [Student Intern, Engineering Project Management](https://careers.celestica.com/job/Newmarket-Student-Intern%2C-Engineering-Project-Management-ON/1464010833/) | Celestica | **Toronto** | Newmarket, ON, CA | - | Yesterday |
 | [IT Summer Student](https://kawartha.bamboohr.com/careers/689) | Kawartha Dairy | **Ontario** | Bobcaygeon, Ontario | Summer 2027 | found 2 days ago |
 | [Intern, AI Machine Learning Developer](https://homedepot.wd5.myworkdayjobs.com/en-US/CareerDepotCanada/job/CANADA-STORE-SUPPORT-CENTER---7000/Intern--AI-Machine-Learning-Developer_Req195010) | The Home Depot | **Canada** | CANADA STORE SUPPORT CENTER - 7000 | - | 3 days ago |
 | [Infrastructure and DevOps Engineer- Intern](https://altera.wd1.myworkdayjobs.com/en-US/altera/job/Toronto-Ontario-Canada/Infrastructure-and-DevOps-Engineer--Intern_R03546) | Altera | **Toronto** | Toronto, Ontario, Canada | - | 3 days ago |
@@ -125,18 +126,21 @@ _Updated Monday 07 December, 03:14 Eastern &middot; 205/207 sources healthy &mid
 | [Optical Engineer - New Grad](https://ciena.wd5.myworkdayjobs.com/en-US/Careers/job/Ottawa/Optical-Engineer---New-Grad_R032146) | Ciena | **Ottawa** | Ottawa | - | 14 days ago |
 | [Embedded Software Developer New Grad](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Developer---New-Grad_R032147) | Ciena | **Ottawa** | Ottawa, ON, Canada | - | 14 days ago |
 | [Software Developer Intern](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---SOTI-XSight--May-2027-12-Months-_R10735) | SOTI | **Toronto** | Mississauga, ON, Canada | - | 14 days ago |
-| [Systems Build Intern - Waterloo University](https://job-boards.greenhouse.io/brave/jobs/8412598) | Brave | **Canada** | Canada | - | 14 days ago |
-| [Software Development Intern - Waterloo University - Web3 Core](https://job-boards.greenhouse.io/brave/jobs/8412532) | Brave | **Canada** | Canada | - | 14 days ago |
-| [Photonics Test Engineer](https://jobs.realventures.com/companies/real-ventures/jobs/100528516-photonics-test-engineer#content) | Real Ventures | **Toronto** | Toronto, ON, Canada | - | 14 days ago |
 | [Test &amp; Integration Technician Co-op](https://jobs.l3harris.com/job/Waterdown-Test-&-Integration-Technician-Co-op-ON-L9H-0C5/1426011400/) | L3Harris Technologies | **Ontario** | Waterdown, ON, CA, L9H 0C5 | - | date unknown |
 | [Quality Systems Co-op (Waterdown, CAN)](https://jobs.l3harris.com/job/Waterdown-Quality-Systems-Co-op-%28Waterdown%2C-CAN%29-ON-L9H-0C5/1428471600/) | L3Harris Technologies | **Ontario** | Waterdown, ON, CA, L9H 0C5 | - | date unknown |
 | [Manufacturing Engineering Intern - Service Co-op](https://jobs.l3harris.com/job/Waterdown-Manufacturing-Engineering-Intern-Service-Co-op-ON-L9H-0C5/1430126700/) | L3Harris Technologies | **Ontario** | Waterdown, ON, CA, L9H 0C5 | - | date unknown |
 | [Systems Engineering (R&amp;A) Co-Op (Waterdown, CAN)](https://jobs.l3harris.com/job/Waterdown-Systems-Engineering-%28R&A%29-Co-Op-%28Waterdown%2C-CAN%29-ON-L9H-0C5/1435257600/) | L3Harris Technologies | **Ontario** | Waterdown, ON, CA, L9H 0C5 | - | date unknown |
 
-<details><summary>Other fields &middot; 123 outside AI/ML</summary>
+<details><summary>Other fields &middot; 124 outside AI/ML</summary>
 
 | Role | Company | City | Location | Term | Posted |
 |---|---|---|---|---|---|
+| [Production Planner Intern](https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Stoney-Creek-Ontario-Canada/Production-Planner-Intern_R0154768) | Hitachi | **Ontario** | Stoney Creek, Ontario, Canada | - | **Today** |
+| [Intern, Quality Assurance Ops](https://saputo.wd5.myworkdayjobs.com/en-US/Saputo_External_Careers/job/Georgetown-ON/Intern--Quality-Assurance-Ops_JR68926) | Saputo | **Toronto** | Georgetown, ON | - | **Today** |
+| [2027 Capital Markets, Global Investment Banking Summer Associate (MBA, Co-op)](https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Capital-Markets--Global-Investment-Banking-Summer-Associate--MBA--Co-op-_R-0000194315) | Royal Bank of Canada | **Toronto** | TORONTO, Ontario, Canada | Summer 2027 | **Today** |
+| [Financial/Market Analyst Intern](https://semtech.wd1.myworkdayjobs.com/en-US/SemtechCareers/job/CAN---Burlington-ON/Financial-Market-Analyst-Intern_REQ3756) | Semtech | **Toronto** | CAN - Burlington, ON | - | **Today** |
+| [Student, Office of the President (Summer 2027)](https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Toronto-Ontario/Student--Office-of-the-President--Summer-2027-_JR00129685) | Sun Life | **Toronto** | Toronto, Ontario | Summer 2027 | **Today** |
+| [Foreign Pharmacy Grad - International Pharmacy Intern](https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1124101?s=gh-internships-2027) | CVS Health | **Toronto** | CO - Aurora | - | **Today** |
 | [Inventory Control and Deployment Summer Student](https://kawartha.bamboohr.com/careers/681) | Kawartha Dairy | **Ontario** | Bobcaygeon, Ontario | Summer 2027 | found 2 days ago |
 | [Health and Safety Summer Student](https://kawartha.bamboohr.com/careers/682) | Kawartha Dairy | **Ontario** | Bobcaygeon, Ontario | Summer 2027 | found 2 days ago |
 | [Materials Replenishment Analyst Summer Student](https://kawartha.bamboohr.com/careers/683) | Kawartha Dairy | **Ontario** | Bobcaygeon, Ontario | Summer 2027 | found 2 days ago |
@@ -168,7 +172,6 @@ _Updated Monday 07 December, 03:14 Eastern &middot; 205/207 sources healthy &mid
 | [Early Talent Recruiter Graduate Leadership Program](https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/Early-Talent-Recruiter-Graduate-Leadership-Program_R_1525360-1) | TD | **Toronto** | Toronto, Ontario | - | 5 days ago |
 | [Early Talent Program Manager Graduate Leadership Program](https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/Early-Talent-Program-Manager-Graduate-Leadership-Program_R_1525372-1) | TD | **Toronto** | Toronto, Ontario | - | 5 days ago |
 | [Risk Management - Market Risk, Interest Rate Risk and P&amp;L Attribution - Intern / Co-Op](https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/Risk-Management---Market-Risk--Interest-Rate-Risk-and-P-L-Attribution---Intern---Co-Op_R_1525368) | TD | **Toronto** | Toronto, Ontario | - | 5 days ago |
-| [Eaton Internship Program - Tax](https://eaton.eightfold.ai/careers/job/687240601862) | Eaton | **Toronto** | Mississauga, Ontario, CAN, L5R 1B8 | - | 5 days ago |
 | [Associate Analyst Intern, Summer 2027](https://jobs.smartrecruiters.com/Klick1/744000164670459) | Klick | **Toronto** | Toronto, ON, Canada | Summer 2027 | 6 days ago |
 | [Assistant Medical Content Designer, Summer 2027](https://jobs.smartrecruiters.com/Klick1/744000164670389) | Klick | **Toronto** | Toronto, Ontario, ca | Summer 2027 | 6 days ago |
 | [Assistant Medical Writer, Summer 2027](https://jobs.smartrecruiters.com/Klick1/744000164670339) | Klick | **Toronto** | Toronto, Ontario, ca | Summer 2027 | 6 days ago |
@@ -243,10 +246,6 @@ _Updated Monday 07 December, 03:14 Eastern &middot; 205/207 sources healthy &mid
 | [First Nations, Inuit, or Métis Students Co-op and Internship Opportunities (Summer 2027)](https://cibc.wd3.myworkdayjobs.com/en-US/campus/job/Toronto-ON/First-Nations--Inuit--or-Mtis-Students-Co-op-and-Internship-Opportunities--Summer-2027-_2624355) | CIBC | **Toronto** | Toronto, ON, New Brunswick VIRTUAL, Alberta VIRTUAL, Newfoundland VIRTUAL, British Columbia VIRTUAL, Nova Scotia VIRTUAL, Northwest Territories VIRTUAL, Nunavut VIRTUAL, Saskatchewan VIRTUAL, Manitoba VIRTUAL, Ontario VIRTUAL, Yukon VIRTUAL, Prince Edward Island VIRTUAL, Canada | Summer 2027 | 14 days ago |
 | [GRM Rotational Associate](https://rbc.wd3.myworkdayjobs.com/en-US/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/GRM-Rotational-Associate_R-0000193252) | Royal Bank of Canada | **Toronto** | TORONTO, Ontario, Canada | - | 14 days ago |
 | [Indigenous Student/Co-Op/Intern Employment Program 2027](https://fa-evcg-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/234501) | BGIS | **Canada** | Canada | - | 14 days ago |
-| [Apprentice Automotive Service Technician Level 2-3](https://jobs.realventures.com/companies/real-ventures/jobs/100527859-apprentice-automotive-service-technician-level-2-3#content) | Real Ventures | **Toronto** | Mississauga, ON, Canada | - | 14 days ago |
-| [Automotive Apprentice Technician (Evening Shift)](https://jobs.realventures.com/companies/real-ventures/jobs/100528544-automotive-apprentice-technician-evening-shift#content) | Real Ventures | **Toronto** | Mississauga, ON, Canada | - | 14 days ago |
-| [Xanadu Residency Program](https://jobs.realventures.com/companies/real-ventures/jobs/100528792-xanadu-residency-program#content) | Real Ventures | **Toronto** | Toronto, ON, Canada | - | 14 days ago |
-| [Automotive Apprentice Technician Level 2-3 (Evening Shift)](https://jobs.realventures.com/companies/real-ventures/jobs/100528972-automotive-apprentice-technician-level-2-3-evening-shift#content) | Real Ventures | **Toronto** | Mississauga, ON, Canada | - | 14 days ago |
 | [Electrical Engineering Co-Op (Waterdown, CAN)](https://jobs.l3harris.com/job/Waterdown-Electrical-Engineering-Co-Op-%28Waterdown%2C-CAN%29-ON-L9H-0C5/1428467500/) | L3Harris Technologies | **Ontario** | Waterdown, ON, CA, L9H 0C5 | - | date unknown |
 | [Inventory Analyst Co-Op (Waterdown, CAN)](https://jobs.l3harris.com/job/Waterdown-Inventory-Analyst-Co-Op-%28Waterdown%2C-CAN%29-ON-L9H-0C5/1428470300/) | L3Harris Technologies | **Ontario** | Waterdown, ON, CA, L9H 0C5 | - | date unknown |
 | [Logistics Co-op](https://jobs.l3harris.com/job/Waterdown-Logistics-Co-op-ON-L9H-0C5/1428471300/) | L3Harris Technologies | **Ontario** | Waterdown, ON, CA, L9H 0C5 | - | date unknown |
@@ -269,32 +268,33 @@ _Updated Monday 07 December, 03:14 Eastern &middot; 205/207 sources healthy &mid
 |---|---|---|
 | Bird Construction \[workday\] | 164 | **FAIL** JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
 | Real Ventures \[getro\] | 963 | **FAIL** ConnectionError: HTTPSConnectionPool(host='jobs.realventures.com', port=443): Max retries |
-| 1Password \[ashby\] | 72 | ok |
+| Vector Institute \[html\] | 31 | **FAIL** HTTPError: 403 Client Error: Forbidden for url: https://vectorinstitute.ai/careers/ |
+| 1Password \[ashby\] | 70 | ok |
 | AB InBev \[workday\] | 65 | ok |
 | AMD \[jibe\] | 78 | ok |
-| Acceldata \[lever\] | 42 | ok |
+| Acceldata \[lever\] | 41 | ok |
 | Accenture \[workday\] | 146 | ok |
 | Ada \[greenhouse\] | 7 | ok |
-| Aerospace Corporation \[oracle\] | 406 | ok |
-| Affirm \[greenhouse\] | 226 | ok |
-| Airbnb \[greenhouse\] | 191 | ok |
+| Aerospace Corporation \[oracle\] | 403 | ok |
+| Affirm \[greenhouse\] | 227 | ok |
+| Airbnb \[greenhouse\] | 192 | ok |
 | Alexion \[workday\] | 121 | ok |
-| Alstom \[successfactors\] | 129 | ok |
+| Alstom \[successfactors\] | 127 | ok |
 | Altera \[workday\] | 178 | ok |
-| Amazon \[amazon\] | 147 | ok |
-| American Express \[oracle\] | 194 | ok |
+| Amazon \[amazon\] | 148 | ok |
+| American Express \[oracle\] | 202 | ok |
 | Analog Devices \[workday\] | 5 | ok |
-| Anthropic \[greenhouse\] | 665 | ok |
-| Aon \[jibe\] | 37 | ok |
+| Anthropic \[greenhouse\] | 674 | ok |
+| Aon \[jibe\] | 35 | ok |
 | Aptiv \[workday\] | 42 | ok |
 | Astera Labs \[greenhouse\] | 72 | ok |
-| AtkinsRéalis \[workday\] | 512 | ok |
+| AtkinsRéalis \[workday\] | 509 | ok |
 | Autodesk \[workday:uni\] | - | **empty** |
 | Autodesk \[workday\] | 6 | ok |
-| BDO Canada \[workday\] | 213 | ok |
-| BGIS \[oracle\] | 262 | ok |
-| BMO \[workday\] | 410 | ok |
-| Bank of Montreal \[workday:Privileged\] | 71 | ok |
+| BDO Canada \[workday\] | 215 | ok |
+| BGIS \[oracle\] | 261 | ok |
+| BMO \[workday\] | 421 | ok |
+| Bank of Montreal \[workday:Privileged\] | 76 | ok |
 | Bank of Montreal \[workday\] | 6 | ok |
 | BenchSci \[lever\] | - | **empty** |
 | BiblioCommons \[workday\] | 4 | ok |
@@ -304,32 +304,32 @@ _Updated Monday 07 December, 03:14 Eastern &middot; 205/207 sources healthy &mid
 | Bree \[ashby\] | 10 | ok |
 | Brookfield \[workday\] | 6 | ok |
 | CIBC \[workday:campus\] | 9 | ok |
-| CIBC \[workday\] | 340 | ok |
+| CIBC \[workday\] | 359 | ok |
 | Canadian-Tech-Internships-2027 \[tracker\] | 222 | ok |
 | Capital One \[workday\] | 537 | ok |
-| Celestica \[successfactors\] | 74 | ok |
+| Celestica \[successfactors\] | 79 | ok |
 | Cerebras \[ashby\] | 111 | ok |
-| Ciena \[workday\] | 84 | ok |
-| Cisco \[html\] | 47 | ok |
+| Ciena \[workday\] | 80 | ok |
+| Cisco \[html\] | 46 | ok |
 | Cisco \[workday\] | 483 | ok |
-| Clearco \[ashby\] | 4 | ok |
+| Clearco \[ashby\] | 3 | ok |
 | Clutch Canada \[greenhouse\] | 84 | ok |
 | Cohere \[ashby\] | 112 | ok |
-| Coinbase \[greenhouse\] | 259 | ok |
+| Coinbase \[greenhouse\] | 256 | ok |
 | Confluent \[ashby\] | - | **empty** |
-| D2L \[greenhouse\] | 26 | ok |
-| Databricks \[greenhouse\] | 844 | ok |
+| D2L \[greenhouse\] | 25 | ok |
+| Databricks \[greenhouse\] | 838 | ok |
 | Deep Genomics \[lever\] | - | **empty** |
-| Definity Financial \[oracle\] | 35 | ok |
+| Definity Financial \[oracle\] | 36 | ok |
 | DoorDash \[greenhouse\] | 41 | ok |
-| Dropbox \[greenhouse\] | 78 | ok |
+| Dropbox \[greenhouse\] | 79 | ok |
 | EUNA Solutions \[bamboohr\] | 40 | ok |
-| Eaton \[eightfold\] | 35 | ok |
-| Elastic \[greenhouse\] | 367 | ok |
-| Entrust \[workday\] | 7 | ok |
+| Eaton \[eightfold\] | 34 | ok |
+| Elastic \[greenhouse\] | 372 | ok |
+| Entrust \[workday\] | 6 | ok |
 | Equitable Bank \[lever\] | 71 | ok |
 | Ericsson \[eightfold\] | 17 | ok |
-| Faire \[greenhouse\] | 73 | ok |
+| Faire \[greenhouse\] | 77 | ok |
 | Float \[ashby\] | 17 | ok |
 | Foresters Financial \[workday\] | 26 | ok |
 | GE Vernova \[workday:vernova\_externalsite\] | 538 | ok |
@@ -338,144 +338,143 @@ _Updated Monday 07 December, 03:14 Eastern &middot; 205/207 sources healthy &mid
 | General Magic \[ashby\] | 3 | ok |
 | Georgian Partners Growth \[ashby\] | 3 | ok |
 | Geotab \[greenhouse\] | 57 | ok |
-| GitLab \[greenhouse\] | 230 | ok |
-| Golden Ventures \[consider\] | 569 | ok |
+| GitLab \[greenhouse\] | 227 | ok |
+| Golden Ventures \[consider\] | 532 | ok |
 | Hitachi Energy \[workday\] | 141 | ok |
-| Hitachi \[workday\] | 142 | ok |
-| Honeywell Aerospace \[oracle\] | 406 | ok |
-| Hootsuite \[greenhouse\] | 17 | ok |
+| Hitachi \[workday\] | 145 | ok |
+| Honeywell Aerospace \[oracle\] | 404 | ok |
+| Hootsuite \[greenhouse\] | 18 | ok |
 | Hopper \[ashby\] | 36 | ok |
-| Huawei \[recruitee\] | 189 | ok |
+| Huawei \[recruitee\] | 188 | ok |
 | Human Computer Lab \[ashby\] | 14 | ok |
 | Ideogram \[ashby\] | 2 | ok |
-| Inovia \[getro\] | 390 | ok |
-| Instacart \[greenhouse\] | 104 | ok |
-| Intel \[workday\] | 631 | ok |
-| Intercept \[bamboohr\] | 9 | ok |
-| Jobber \[ashby\] | 39 | ok |
-| KPMG \[jibe\] | 118 | ok |
+| Inovia \[getro\] | 387 | ok |
+| Instacart \[greenhouse\] | 102 | ok |
+| Intel \[workday\] | 637 | ok |
+| Intercept \[bamboohr\] | 8 | ok |
+| Jobber \[ashby\] | 40 | ok |
+| KPMG \[jibe\] | 128 | ok |
 | Kawartha Dairy \[bamboohr\] | 21 | ok |
-| Kensington \[greenhouse\] | 21 | ok |
+| Kensington \[greenhouse\] | 20 | ok |
 | Kepler Communications \[lever\] | 12 | ok |
-| Kinaxis \[icims\] | 97 | ok |
-| Kinaxis \[jibe\] | 70 | ok |
-| Kindred AI \[ashby\] | 3 | ok |
-| Klick \[smartrecruiters\] | 59 | ok |
+| Kinaxis \[icims\] | 91 | ok |
+| Kinaxis \[jibe\] | 65 | ok |
+| Kindred AI \[ashby\] | 4 | ok |
+| Klick \[smartrecruiters\] | 57 | ok |
 | Klue \[ashby\] | 7 | ok |
-| L3Harris Technologies \[successfactors\] | 71 | ok |
+| L3Harris Technologies \[successfactors\] | 67 | ok |
 | Lightmatter \[greenhouse\] | 83 | ok |
-| Loblaw Companies \[workday\] | 639 | ok |
+| Loblaw Companies \[workday\] | 622 | ok |
 | Loblaw Digital \[smartrecruiters\] | 4 | ok |
-| Loopio \[ashby\] | 10 | ok |
-| Lumentum \[workday\] | 276 | ok |
+| Loopio \[ashby\] | 8 | ok |
+| Lumentum \[workday\] | 274 | ok |
 | Lyft \[greenhouse\] | 147 | ok |
-| Mackenzie Investments \[icims\] | 22 | ok |
-| Magna \[workday\] | 190 | ok |
+| Mackenzie Investments \[icims\] | 21 | ok |
+| Magna \[workday\] | 191 | ok |
 | Magnet Forensics \[lever\] | 31 | ok |
 | Manulife Financial \[workday:MFCJH\_adminJobs\] | 4 | ok |
-| Manulife Financial \[workday\] | 144 | ok |
+| Manulife Financial \[workday\] | 153 | ok |
 | Maple Leaf Sports &amp; Entertainment Partnership (MLSE) \[workday\] | 73 | ok |
 | Marvell \[workday:MarvellCareers2\] | 1 | ok |
 | Marvell \[workday\] | 19 | ok |
 | Member Solutions \[workday\] | 23 | ok |
 | Method \[greenhouse\] | 14 | ok |
 | Microsoft \[eightfold\] | 40 | ok |
-| Miovision \[ashby\] | 12 | ok |
-| MongoDB \[greenhouse\] | 431 | ok |
-| Multimatic \[workday\] | 51 | ok |
-| NAV CANADA \[workday\] | 27 | ok |
-| Neo Financial \[ashby\] | 57 | ok |
-| New-Grad-Positions \[tracker\] | 3101 | ok |
-| Nokia \[oracle\] | 22 | ok |
+| Miovision \[ashby\] | 16 | ok |
+| MongoDB \[greenhouse\] | 433 | ok |
+| Multimatic \[workday\] | 52 | ok |
+| NAV CANADA \[workday\] | 28 | ok |
+| Neo Financial \[ashby\] | 56 | ok |
+| New-Grad-Positions \[tracker\] | 3071 | ok |
+| Nokia \[oracle\] | 23 | ok |
 | Nuclear Promise X \[ashby\] | 22 | ok |
 | Nvidia \[workday\] | 18 | ok |
-| OLG \[workday\] | 4 | ok |
-| Okta \[greenhouse\] | 358 | ok |
+| OLG \[workday\] | 3 | ok |
+| Okta \[greenhouse\] | 350 | ok |
 | Ontario Power Generation \[html\] | 15 | ok |
-| OpenAI \[ashby\] | 884 | ok |
+| OpenAI \[ashby\] | 887 | ok |
 | PagerDuty \[greenhouse\] | 51 | ok |
 | Picton Mahoney Asset Management \[bamboohr\] | 22 | ok |
-| Pinterest \[greenhouse\] | 145 | ok |
+| Pinterest \[greenhouse\] | 146 | ok |
 | PlayStation Waterloo Co-Op \[greenhouse\] | 3 | ok |
 | Plusgrade \[workday\] | 19 | ok |
-| PointClickCare \[lever\] | 82 | ok |
+| PointClickCare \[lever\] | 80 | ok |
 | Q-Block Computing \[breezy\] | 22 | ok |
-| Qualcomm \[eightfold\] | 35 | ok |
+| Qualcomm \[eightfold\] | 33 | ok |
 | Quora \[ashby\] | 8 | ok |
 | RSM \[workday\] | 65 | ok |
 | Ramp \[ashby\] | 185 | ok |
-| Reddit \[greenhouse\] | 171 | ok |
+| Reddit \[greenhouse\] | 173 | ok |
 | Revvity \[workday\] | 1 | ok |
-| Rivian and Volkswagen Group Technologies \[ashby\] | 168 | ok |
-| Robinhood \[greenhouse\] | 179 | ok |
+| Rivian and Volkswagen Group Technologies \[ashby\] | 169 | ok |
+| Robinhood \[greenhouse\] | 177 | ok |
 | Rockwell Automation \[workday:External\_Rockwell\_Automation\] | 30 | ok |
 | Rockwell Automation \[workday\] | 6 | ok |
 | Rodan Energy Solutions \[jazzhr\] | 17 | ok |
 | Rogers \[successfactors:co-op\] | - | **empty** |
-| Rogers \[successfactors\] | 105 | ok |
-| Royal Bank of Canada \[workday:ExternalPrivatePostingStudents\] | 19 | ok |
+| Rogers \[successfactors\] | 103 | ok |
+| Royal Bank of Canada \[workday:ExternalPrivatePostingStudents\] | 18 | ok |
 | Royal Bank of Canada \[workday:rbcglobal1\] | 454 | ok |
-| Royal Bank of Canada \[workday\] | 41 | ok |
+| Royal Bank of Canada \[workday\] | 43 | ok |
 | Ryan \[workday\] | 19 | ok |
 | S&amp;P Global \[workday\] | 18 | ok |
-| SOTI \[workday\] | 21 | ok |
-| Samsara \[greenhouse\] | 299 | ok |
+| SOTI \[workday\] | 22 | ok |
+| Samsara \[greenhouse\] | 300 | ok |
 | Sanofi \[workday\] | 18 | ok |
-| Saputo \[workday\] | 139 | ok |
-| Scale AI \[greenhouse\] | 160 | ok |
+| Saputo \[workday\] | 140 | ok |
+| Scale AI \[greenhouse\] | 159 | ok |
 | Scotiabank \[successfactors:co-op\] | 3 | ok |
 | Scotiabank \[successfactors\] | 4 | ok |
-| Semtech \[workday\] | 29 | ok |
+| Semtech \[workday\] | 28 | ok |
 | ServiceNow \[smartrecruiters\] | 26 | ok |
 | Shakepay \[greenhouse\] | 6 | ok |
 | Shopify \[html\] | 113 | ok |
-| ShyftLabs \[lever\] | 26 | ok |
-| SiTime \[greenhouse\] | 209 | ok |
+| ShyftLabs \[lever\] | 23 | ok |
+| SiTime \[greenhouse\] | 206 | ok |
 | Signal 1 \[bamboohr\] | 7 | ok |
 | Snowflake \[ashby\] | 402 | ok |
 | Solink \[ashby\] | 24 | ok |
 | Spaceium \[greenhouse\] | 11 | ok |
-| StackAdapt \[greenhouse\] | 77 | ok |
+| StackAdapt \[greenhouse\] | 75 | ok |
 | Stantec \[oracle\] | 271 | ok |
-| Stripe \[greenhouse\] | 753 | ok |
-| Summer2027-Internships \[tracker\] | 5114 | ok |
+| Stripe \[greenhouse\] | 747 | ok |
+| Summer2027-Internships \[tracker\] | 5036 | ok |
 | Sun Life \[workday:Campus\] | 1 | ok |
-| Sun Life \[workday\] | 81 | ok |
+| Sun Life \[workday\] | 90 | ok |
 | Super.com \[ashby\] | 12 | ok |
-| TD \[workday\] | 563 | ok |
+| TD \[workday\] | 581 | ok |
 | TELUS \[successfactors:co-op\] | - | **empty** |
-| TELUS \[successfactors\] | 11 | ok |
-| TMX Group \[workday\] | 90 | ok |
-| Tailscale \[greenhouse\] | 90 | ok |
+| TELUS \[successfactors\] | 12 | ok |
+| TMX Group \[workday\] | 91 | ok |
+| Tailscale \[greenhouse\] | 88 | ok |
 | Telus Digital \[ashby\] | 48 | ok |
 | Tenstorrent \[greenhouse:tenstorrentuniversity\] | 12 | ok |
-| Tenstorrent \[greenhouse\] | 140 | ok |
-| Thinkific \[ashby\] | 3 | ok |
+| Tenstorrent \[greenhouse\] | 144 | ok |
+| Thinkific \[ashby\] | 4 | ok |
 | Thomson Reuters \[workday\] | 18 | ok |
 | Trimble \[workday\] | 4 | ok |
-| Twilio \[greenhouse\] | 102 | ok |
-| Ubisoft \[smartrecruiters\] | 92 | ok |
+| Twilio \[greenhouse\] | 105 | ok |
+| Ubisoft \[smartrecruiters\] | 89 | ok |
 | Varian \[workday\] | 19 | ok |
-| Vector Institute \[html\] | 31 | ok |
 | Veeda AI \[ashby\] | 13 | ok |
-| W.W. Grainger \[successfactors\] | 13 | ok |
-| WTW \[oracle\] | 359 | ok |
-| Waabi \[lever\] | 73 | ok |
+| W.W. Grainger \[successfactors\] | 14 | ok |
+| WTW \[oracle\] | 367 | ok |
+| Waabi \[lever\] | 72 | ok |
 | Wattpad \[lever\] | 17 | ok |
-| Wealthsimple \[ashby\] | 31 | ok |
-| Workday \[workday\] | 1 | ok |
+| Wealthsimple \[ashby\] | 30 | ok |
+| Workday \[workday\] | 2 | ok |
 | Xanadu \[jazzhr\] | 1 | ok |
 | Yotta Labs \[ashby\] | 4 | ok |
 | Zurich Insurance \[successfactors\] | 26 | ok |
-| Zynga \[greenhouse\] | 10 | ok |
+| Zynga \[greenhouse\] | 9 | ok |
 | ecobee \[html\] | 26 | ok |
 | exacare ai \[rippling\] | 32 | ok |
 | speedyapply-AI-2027 \[tracker\] | 825 | ok |
 | speedyapply-SWE-2027 \[tracker\] | 763 | ok |
-| vansh-Summer2027 \[tracker\] | 2623 | ok |
+| vansh-Summer2027 \[tracker\] | 2616 | ok |
 | zapply-Internships-2027 \[tracker\] | 600 | ok |
 
-_Plus 239 boards discovered from Canadian postings: 239 ok, 48 promoted, 176 demoted._
+_Plus 239 boards discovered from Canadian postings: 239 ok, 49 promoted, 177 demoted._
 
 <!-- radar:listings:end -->
 
