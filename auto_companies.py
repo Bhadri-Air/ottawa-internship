@@ -21,7 +21,9 @@ AUTO_COMPANIES: list[dict] = [
     {'name': 'BiblioCommons', 'platform': 'workday', 'token': 'https://volarisgroup.wd3.myworkdayjobs.com/wday/cxs/volarisgroup/BiblioCommons/jobs', 'ai_native': False},
     {'name': 'Brave', 'platform': 'greenhouse', 'token': 'brave', 'ai_native': False},
     {'name': 'Brookfield', 'platform': 'workday', 'token': 'https://brookfield.wd5.myworkdayjobs.com/wday/cxs/brookfield/brookfieldprivate/jobs', 'ai_native': False},
+    {'name': 'Capital One', 'platform': 'workday', 'token': 'https://capitalone.wd12.myworkdayjobs.com/wday/cxs/capitalone/Capital_One/jobs', 'ai_native': False},
     {'name': 'Celestica', 'platform': 'successfactors', 'token': 'https://careers.celestica.com/search/?q=&locationsearch=Ontario', 'ai_native': False},
+    {'name': 'DFX5', 'platform': 'bamboohr', 'token': 'dfx5hq', 'ai_native': False},
     {'name': 'DoorDash', 'platform': 'greenhouse', 'token': 'doordashcanada', 'ai_native': False},
     {'name': 'Eaton', 'platform': 'eightfold', 'token': 'eaton.eightfold.ai|eaton.com', 'ai_native': False},
     {'name': 'EUNA Solutions', 'platform': 'bamboohr', 'token': 'euna', 'ai_native': False},
@@ -62,8 +64,6 @@ AUTO_COMPANIES: list[dict] = [
     {'name': 'Veeda AI', 'platform': 'ashby', 'token': 'veeda-ai', 'ai_native': False},
     {'name': 'W.W. Grainger', 'platform': 'successfactors', 'token': 'https://jobs.grainger.com/search/?q=&locationsearch=Ontario', 'ai_native': False},
     {'name': 'Workday', 'platform': 'workday', 'token': 'https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday_Early_Career/jobs', 'ai_native': False},
-    {'name': 'WTW', 'platform': 'oracle', 'token': 'https://eedu.fa.em3.oraclecloud.com|CX_1003', 'ai_native': False},
     {'name': 'Yotta Labs', 'platform': 'ashby', 'token': 'yotta', 'ai_native': False},
-    {'name': 'Zurich Insurance', 'platform': 'successfactors', 'token': 'https://www.careers.zurich.com/search/?q=&locationsearch=Ontario', 'ai_native': False},
     {'name': 'Zynga', 'platform': 'greenhouse', 'token': 'zyngaearlycareers', 'ai_native': False},
 ]
