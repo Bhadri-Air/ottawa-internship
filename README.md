@@ -37,7 +37,7 @@ Everything between the markers is generated. Don't edit it by hand.
 
 <!-- radar:listings:start -->
 
-_Updated Saturday 19 December, 09:22 Eastern &middot; 207/215 sources healthy &middot; last 14 days, newest first._
+_Updated Saturday 19 December, 15:02 Eastern &middot; 207/215 sources healthy &middot; last 14 days, newest first._
 
 ### 🤖 AI/ML &middot; 27 roles &middot; last 14 days
 
@@ -333,18 +333,18 @@ _Updated Saturday 19 December, 09:22 Eastern &middot; 207/215 sources healthy &m
 | Acceldata \[lever\] | 41 | ok |
 | Accenture \[workday\] | 166 | ok |
 | Ada \[greenhouse\] | 7 | ok |
-| Aerospace Corporation \[oracle\] | 386 | ok |
+| Aerospace Corporation \[oracle\] | 388 | ok |
 | Affirm \[greenhouse\] | 219 | ok |
 | Airbnb \[greenhouse\] | 189 | ok |
 | Alexion \[workday\] | 121 | ok |
 | Alstom \[successfactors\] | 110 | ok |
 | Altera \[workday\] | 179 | ok |
 | Amazon \[amazon\] | 153 | ok |
-| American Express \[oracle\] | 246 | ok |
+| American Express \[oracle\] | 242 | ok |
 | Analog Devices \[workday\] | 5 | ok |
 | Anthropic \[greenhouse\] | 726 | ok |
 | Aptiv \[workday\] | 26 | ok |
-| Astera Labs \[greenhouse\] | 66 | ok |
+| Astera Labs \[greenhouse\] | 67 | ok |
 | AtkinsRéalis \[workday\] | 523 | ok |
 | Autodesk \[workday:uni\] | - | **empty** |
 | Autodesk \[workday\] | 3 | ok |
@@ -363,7 +363,7 @@ _Updated Saturday 19 December, 09:22 Eastern &middot; 207/215 sources healthy &m
 | CIBC \[workday:campus\] | 10 | ok |
 | CIBC \[workday\] | 375 | ok |
 | CVS Health \[workday\] | 772 | ok |
-| Canadian-Tech-Internships-2027 \[tracker\] | 245 | ok |
+| Canadian-Tech-Internships-2027 \[tracker\] | 237 | ok |
 | Capital One \[workday\] | 524 | ok |
 | Celestica \[successfactors\] | 74 | ok |
 | Cerebras \[ashby\] | 107 | ok |
@@ -388,7 +388,7 @@ _Updated Saturday 19 December, 09:22 Eastern &middot; 207/215 sources healthy &m
 | Elastic \[greenhouse\] | 324 | ok |
 | Entrust \[workday\] | 8 | ok |
 | Equitable Bank \[lever\] | 71 | ok |
-| Ericsson \[eightfold\] | 15 | ok |
+| Ericsson \[eightfold\] | 16 | ok |
 | Faire \[greenhouse\] | 69 | ok |
 | Float \[ashby\] | 19 | ok |
 | Foresters Financial \[workday\] | 26 | ok |
@@ -423,7 +423,7 @@ _Updated Saturday 19 December, 09:22 Eastern &middot; 207/215 sources healthy &m
 | Klue \[ashby\] | 8 | ok |
 | L3Harris Technologies \[successfactors\] | 82 | ok |
 | Lightmatter \[greenhouse\] | 83 | ok |
-| Loblaw Companies \[workday\] | 628 | ok |
+| Loblaw Companies \[workday\] | 629 | ok |
 | Loblaw Digital \[smartrecruiters\] | 4 | ok |
 | Loopio \[ashby\] | 10 | ok |
 | Lumentum \[workday\] | 254 | ok |
@@ -444,14 +444,14 @@ _Updated Saturday 19 December, 09:22 Eastern &middot; 207/215 sources healthy &m
 | Multiverse Computing \[teamtailor\] | 12 | ok |
 | NAV CANADA \[workday\] | 26 | ok |
 | Neo Financial \[ashby\] | 51 | ok |
-| New-Grad-Positions \[tracker\] | 3052 | ok |
+| New-Grad-Positions \[tracker\] | 3053 | ok |
 | Nokia \[oracle\] | 23 | ok |
 | Nuclear Promise X \[ashby\] | 26 | ok |
 | Nvidia \[workday\] | 18 | ok |
 | OLG \[workday\] | 1 | ok |
 | Okta \[greenhouse\] | 331 | ok |
 | Ontario Power Generation \[html\] | 15 | ok |
-| OpenAI \[ashby\] | 907 | ok |
+| OpenAI \[ashby\] | 906 | ok |
 | PagerDuty \[greenhouse\] | 43 | ok |
 | Picton Mahoney Asset Management \[bamboohr\] | 22 | ok |
 | Pinterest \[greenhouse\] | 129 | ok |
@@ -468,7 +468,7 @@ _Updated Saturday 19 December, 09:22 Eastern &middot; 207/215 sources healthy &m
 | Reddit \[greenhouse\] | 175 | ok |
 | Revvity \[workday\] | 1 | ok |
 | Rivian and Volkswagen Group Technologies \[ashby\] | 164 | ok |
-| Robinhood \[greenhouse\] | 214 | ok |
+| Robinhood \[greenhouse\] | 215 | ok |
 | Rockwell Automation \[workday:External\_Rockwell\_Automation\] | 30 | ok |
 | Rockwell Automation \[workday\] | 6 | ok |
 | Rodan Energy Solutions \[jazzhr\] | 17 | ok |
@@ -480,7 +480,7 @@ _Updated Saturday 19 December, 09:22 Eastern &middot; 207/215 sources healthy &m
 | Ryan \[workday\] | 16 | ok |
 | S&amp;P Global \[workday\] | 19 | ok |
 | SOTI \[workday\] | 17 | ok |
-| Samsara \[greenhouse\] | 312 | ok |
+| Samsara \[greenhouse\] | 313 | ok |
 | Sanofi \[workday\] | 18 | ok |
 | Saputo \[workday\] | 144 | ok |
 | Scale AI \[greenhouse\] | 152 | ok |
@@ -500,11 +500,11 @@ _Updated Saturday 19 December, 09:22 Eastern &middot; 207/215 sources healthy &m
 | StackAdapt \[greenhouse\] | 65 | ok |
 | Stantec \[oracle\] | 271 | ok |
 | Stripe \[greenhouse\] | 741 | ok |
-| Summer2027-Internships \[tracker\] | 5153 | ok |
+| Summer2027-Internships \[tracker\] | 5156 | ok |
 | Sun Life \[workday:Campus\] | 2 | ok |
 | Sun Life \[workday\] | 92 | ok |
 | Super.com \[ashby\] | 12 | ok |
-| TD \[workday\] | 583 | ok |
+| TD \[workday\] | 582 | ok |
 | TELUS \[successfactors:co-op\] | - | **empty** |
 | TELUS \[successfactors\] | 12 | ok |
 | TMX Group \[workday\] | 80 | ok |
@@ -531,12 +531,12 @@ _Updated Saturday 19 December, 09:22 Eastern &middot; 207/215 sources healthy &m
 | Zynga \[greenhouse\] | 5 | ok |
 | ecobee \[html\] | 26 | ok |
 | exacare ai \[rippling\] | 32 | ok |
-| speedyapply-AI-2027 \[tracker\] | 821 | ok |
-| speedyapply-SWE-2027 \[tracker\] | 692 | ok |
-| vansh-Summer2027 \[tracker\] | 2926 | ok |
+| speedyapply-AI-2027 \[tracker\] | 820 | ok |
+| speedyapply-SWE-2027 \[tracker\] | 689 | ok |
+| vansh-Summer2027 \[tracker\] | 2931 | ok |
 | zapply-Internships-2027 \[tracker\] | 600 | ok |
 
-_Plus 242 boards discovered from Canadian postings: 241 ok, 1 failing, 47 promoted, 216 demoted._
+_Plus 242 boards discovered from Canadian postings: 240 ok, 2 failing, 47 promoted, 216 demoted._
 
 <!-- radar:listings:end -->
 
