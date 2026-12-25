@@ -37,7 +37,7 @@ Everything between the markers is generated. Don't edit it by hand.
 
 <!-- radar:listings:start -->
 
-_Updated Friday 25 December, 01:24 Eastern &middot; 189/196 sources healthy &middot; AI/ML last 14 days, others last 7 days, newest first._
+_Updated Friday 25 December, 10:56 Eastern &middot; 189/196 sources healthy &middot; AI/ML last 14 days, others last 7 days, newest first._
 
 ### 🤖 AI/ML &middot; 20 roles &middot; last 14 days
 
@@ -64,10 +64,11 @@ _Updated Friday 25 December, 01:24 Eastern &middot; 189/196 sources healthy &mid
 | [Engineering AI Development Intern](https://careers.celestica.com/job/Toronto-Student-Intern,-Engineering-AI-Development-ON/1460691233/?ats=successfactors) | Celestica | **Toronto** | Toronto, ON | - | 11 days ago |
 | [AI Agent Developer and Sales Enablement Intern (Summer 2027)](https://careers.celestica.com/job/Remote-Employee-Canada-Student-Intern,-AI-Agent-Developer-and-Sales-Enablement-ON/1460765233/?ats=successfactors) | Celestica | **Remote** | Remote, Canada | Summer 2027 | 11 days ago |
 
-### 💻 Software &amp; tech &middot; 47 roles &middot; last 7 days
+### 💻 Software &amp; tech &middot; 48 roles &middot; last 7 days
 
 | Role | Company | City | Location | Term | Posted |
 |---|---|---|---|---|---|
+| [Student – Information Technology/GIS Intern, Summer 2027](https://recruiting.ultipro.ca/COR5005CTOS/JobBoard/0978b5bd-56c3-4da2-b794-f846e3f339a3/OpportunityDetail?opportunityId=319d0e0f-6ca8-4703-b4fb-0eae8917a4ad) | Township of Springwater | **Ontario** | Minesing, ON, Canada | Summer 2027 | **Today** |
 | [Summer 2027 - Co-Op - Data Analytics &amp; Supply Chain - Durham Region](https://jobs.opg.com/job/Summer-2027-Co-Op-Data-Analytics-&amp;-Supply-Chain-Durham-Region/60521-en_GB) | Ontario Power Generation | **Ontario** | Ontario, Canada | Summer 2027 | **found today** |
 | [Summer 2027 - Co-Op - Computer Science &amp; IT - Durham Region](https://jobs.opg.com/job/Summer-2027-Co-Op-Computer-Science-&amp;-IT-Durham-Region/60553-en_GB) | Ontario Power Generation | **Ontario** | Ontario, Canada | Summer 2027 | **found today** |
 | [Summer 2027 - Co-Op - Engineering - Durham Region](https://jobs.opg.com/job/Summer-2027-Co-Op-Engineering-Durham-Region/60531-en_GB) | Ontario Power Generation | **Ontario** | Ontario, Canada | Summer 2027 | found yesterday |
@@ -116,7 +117,7 @@ _Updated Friday 25 December, 01:24 Eastern &middot; 189/196 sources healthy &mid
 | [Software Development Engineer – Early Career - Robotics](https://amazon.jobs/en/jobs/10633466/software-development-engineer-robotics-early-career-2027) | Amazon | **Toronto** | Toronto, ON, Canada | - | 7 days ago |
 | [Intern, Software Engineering (12-month) - Burlington, ON](https://eaton.eightfold.ai/careers/job/687240420337) | Eaton | **Toronto** | Burlington, Ontario, CAN, L7L 5Z1 | - | 7 days ago |
 
-<details><summary>Other fields &middot; 106 outside AI/ML</summary>
+<details><summary>Other fields &middot; 105 outside AI/ML</summary>
 
 | Role | Company | City | Location | Term | Posted |
 |---|---|---|---|---|---|
@@ -131,7 +132,6 @@ _Updated Friday 25 December, 01:24 Eastern &middot; 189/196 sources healthy &mid
 | [Summer 2027 - Skilled Trades Co-Op - Non-Destructive - Durham Region](https://jobs.opg.com/job/Summer-2027-Skilled-Trades-Co-Op-Non-Destructive-Durham-Region/60540-en_GB) | Ontario Power Generation | **Ontario** | Ontario, Canada | Summer 2027 | found yesterday |
 | [2027 CAE, Summer Global Credit Intern (4 months)](https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CAE--Summer-Global-Credit-Intern--4-months-_R-0000195912) | Royal Bank of Canada | **Toronto** | TORONTO, Ontario, Canada | Summer 2027 | Yesterday |
 | [Student, Product and Channel Marketing (Summer 2027)](https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Toronto-Ontario/Student--Product-and-Channel-Marketing--Summer-2027-_JR00131069) | Sun Life | **Toronto** | Toronto, Ontario | Summer 2027 | Yesterday |
-| [Mortgage Operations Analyst (Co-op)](https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Toronto-Ontario/Mortgage-Operations-Analyst--Co-op-_JR26091423) | Manulife Financial | **Toronto** | Toronto, Ontario | - | 2 days ago |
 | [Co-op or Intern, FR&amp;I (Summer 2027)](https://bdo.wd3.myworkdayjobs.com/en-US/BDO/job/Ottawa---Kent-St/Co-op-or-Intern--FR-I--Summer-2027-_JR7564) | BDO Canada | **Ottawa** | Ottawa - Kent St | Summer 2027 | 2 days ago |
 | [Co-op or Intern, Financial Reporting &amp; Insights (Summer 2027)](https://bdo.wd3.myworkdayjobs.com/en-US/BDO/job/Ottawa---Kent-St/Co-op-or-Intern--Financial-Reporting---Insights--Summer-2027-_JR7565) | BDO Canada | **Ottawa** | Ottawa - Kent St | Summer 2027 | 2 days ago |
 | [High Speed SerDes Analog Physical Design Layout PEY](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Canada-Toronto/High-Speed-SerDes-Analog-Physical-Design-Layout-PEY_JR0290101) | Intel | **Toronto** | Canada, Toronto | - | 2 days ago |
@@ -234,7 +234,7 @@ _Updated Friday 25 December, 01:24 Eastern &middot; 189/196 sources healthy &mid
 | Source | Postings | Status |
 |---|---|---|
 | AMD \[jibe\] | - | **FAIL** ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceede |
-| Aon \[jibe\] | - | **FAIL** JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
+| Aon \[jibe\] | - | **FAIL** HTTPError: 403 Client Error: Forbidden for url: https://www.aon.com/en/about/careers?keywo |
 | Kinaxis \[icims\] | - | **FAIL** ConnectionError: HTTPSConnectionPool(host='careers-kinaxis.icims.com', port=443): Max retr |
 | Kinaxis \[jibe\] | - | **FAIL** ConnectTimeout: HTTPSConnectionPool(host='kinaxis.jibeapply.com', port=443): Max retries e |
 | Mackenzie Investments \[icims\] | - | **FAIL** ConnectionError: HTTPSConnectionPool(host='careersen-mackenzieinvestments.icims.com', port |
@@ -248,8 +248,8 @@ _Updated Friday 25 December, 01:24 Eastern &middot; 189/196 sources healthy &mid
 | Affirm \[greenhouse\] | 202 | ok |
 | Airbnb \[greenhouse\] | 198 | ok |
 | Altera \[workday\] | 179 | ok |
-| Amazon \[amazon\] | 153 | ok |
-| American Express \[oracle\] | 230 | ok |
+| Amazon \[amazon\] | 152 | ok |
+| American Express \[oracle\] | 218 | ok |
 | Anthropic \[greenhouse\] | 736 | ok |
 | Aptiv \[workday\] | 25 | ok |
 | Astera Labs \[greenhouse\] | 65 | ok |
@@ -268,7 +268,7 @@ _Updated Friday 25 December, 01:24 Eastern &middot; 189/196 sources healthy &mid
 | Bree \[ashby\] | 11 | ok |
 | Brookfield \[workday\] | 6 | ok |
 | CIBC \[workday:campus\] | 10 | ok |
-| CIBC \[workday\] | 385 | ok |
+| CIBC \[workday\] | 380 | ok |
 | Canadian-Tech-Internships-2027 \[tracker\] | 222 | ok |
 | Capital One \[workday\] | 507 | ok |
 | Celestica \[successfactors\] | 74 | ok |
@@ -307,13 +307,13 @@ _Updated Friday 25 December, 01:24 Eastern &middot; 189/196 sources healthy &mid
 | Golden Ventures \[consider\] | 638 | ok |
 | Hitachi Energy \[workday\] | 135 | ok |
 | Hitachi \[workday\] | 135 | ok |
-| Honeywell Aerospace \[oracle\] | 393 | ok |
+| Honeywell Aerospace \[oracle\] | 395 | ok |
 | Hootsuite \[greenhouse\] | 21 | ok |
 | Hopper \[ashby\] | 65 | ok |
 | Huawei \[recruitee\] | 186 | ok |
 | Human Computer Lab \[ashby\] | 4 | ok |
 | Ideogram \[ashby\] | 2 | ok |
-| Inovia \[getro\] | 382 | ok |
+| Inovia \[getro\] | 388 | ok |
 | Instacart \[greenhouse\] | 67 | ok |
 | Intel \[workday\] | 595 | ok |
 | Intercept \[bamboohr\] | 7 | ok |
@@ -330,7 +330,7 @@ _Updated Friday 25 December, 01:24 Eastern &middot; 189/196 sources healthy &mid
 | Loblaw Companies \[workday\] | 639 | ok |
 | Loblaw Digital \[smartrecruiters\] | 4 | ok |
 | Loopio \[ashby\] | 7 | ok |
-| Lumentum \[workday\] | 245 | ok |
+| Lumentum \[workday\] | 246 | ok |
 | Lyft \[greenhouse\] | 154 | ok |
 | Magna \[workday\] | 176 | ok |
 | Magnet Forensics \[lever\] | 24 | ok |
@@ -355,7 +355,7 @@ _Updated Friday 25 December, 01:24 Eastern &middot; 189/196 sources healthy &mid
 | OpenAI \[ashby\] | 878 | ok |
 | PagerDuty \[greenhouse\] | 47 | ok |
 | Picton Mahoney Asset Management \[bamboohr\] | 22 | ok |
-| Pinterest \[greenhouse\] | 139 | ok |
+| Pinterest \[greenhouse\] | 136 | ok |
 | PlayStation Waterloo Co-Op \[greenhouse\] | 2 | ok |
 | Plusgrade \[workday\] | 20 | ok |
 | PointClickCare \[lever\] | 73 | ok |
@@ -382,7 +382,7 @@ _Updated Friday 25 December, 01:24 Eastern &middot; 189/196 sources healthy &mid
 | Ryan \[workday\] | 14 | ok |
 | S&amp;P Global \[workday\] | 20 | ok |
 | SOTI \[workday\] | 19 | ok |
-| Samsara \[greenhouse\] | 308 | ok |
+| Samsara \[greenhouse\] | 312 | ok |
 | Scale AI \[greenhouse\] | 145 | ok |
 | Scotiabank \[successfactors:co-op\] | 39 | ok |
 | Scotiabank \[successfactors\] | 39 | ok |
@@ -399,7 +399,7 @@ _Updated Friday 25 December, 01:24 Eastern &middot; 189/196 sources healthy &mid
 | StackAdapt \[greenhouse\] | 68 | ok |
 | Stantec \[oracle\] | 273 | ok |
 | Stripe \[greenhouse\] | 721 | ok |
-| Summer2027-Internships \[tracker\] | 5167 | ok |
+| Summer2027-Internships \[tracker\] | 5168 | ok |
 | Sun Life \[workday:Campus\] | 10 | ok |
 | Sun Life \[workday\] | 96 | ok |
 | TD Synnex \[workday\] | 16 | ok |
@@ -427,10 +427,10 @@ _Updated Friday 25 December, 01:24 Eastern &middot; 189/196 sources healthy &mid
 | ecobee \[html\] | 26 | ok |
 | speedyapply-AI-2027 \[tracker\] | 795 | ok |
 | speedyapply-SWE-2027 \[tracker\] | 659 | ok |
-| vansh-Summer2027 \[tracker\] | 3011 | ok |
+| vansh-Summer2027 \[tracker\] | 3014 | ok |
 | zapply-Internships-2027 \[tracker\] | 600 | ok |
 
-_Plus 149 boards discovered from Canadian postings: 144 ok, 5 failing, 37 promoted, 107 demoted._
+_Plus 145 boards discovered from Canadian postings: 144 ok, 1 failing, 37 promoted, 108 demoted._
 
 <!-- radar:listings:end -->
 
