@@ -37,12 +37,16 @@ Everything between the markers is generated. Don't edit it by hand.
 
 <!-- radar:listings:start -->
 
-_Updated Saturday 26 December, 10:04 Eastern &middot; 190/197 sources healthy &middot; AI/ML last 14 days, others last 7 days, newest first._
+_Updated Saturday 26 December, 15:18 Eastern &middot; 191/198 sources healthy &middot; AI/ML last 14 days, others last 7 days, newest first._
 
-### 🤖 AI/ML &middot; 26 roles &middot; last 14 days
+### 🤖 AI/ML &middot; 29 roles &middot; last 14 days
 
 | Role | Company | City | Location | Term | Posted |
 |---|---|---|---|---|---|
+| [Data Science Intern - Elevate, Summer 2027](https://simon-kucher.csod.com/ux/ats/careersite/6/requisition/4235/application?c=simon-kucher) | Simon-Kucher | **Toronto** | Toronto, ON, Canada | Summer 2027 | **Today** |
+| [AI &amp; ML Developer Intern](https://trench.csod.com/ux/ats/careersite/1/requisition/1720/application?c=trench) | Trench Group | **Toronto** | Scarborough, ON, Canada | - | **Today** |
+| [AI &amp; Robotics Intern](https://trench.csod.com/ux/ats/careersite/1/requisition/1722/application?c=trench) | Trench Group | **Toronto** | Scarborough, ON, Canada | - | **Today** |
+| [Artificial Intelligence &amp; Machine Learning Intern - Applied Sciences](https://trench.csod.com/ux/ats/careersite/1/requisition/1723/application?c=trench) | Trench Group | **Toronto** | Scarborough, ON, Canada | - | **Today** |
 | [Analyst Intern - Analytic Insights, Summer 2027](https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Analytic-Insights-Summer-2027-Toronto-ON-M5H-0A9/1457358100/?ats=successfactors) <br><sub>AI in description: data science, generative AI, AI agents</sub> | Deloitte | **Toronto** | Toronto, ON, Canada | Summer 2027 | Yesterday |
 | [Analyst Intern, Analytic Insights, Summer](https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Analytic-Insights-Summer-2027-Toronto-ON-M5H-0A9/1457358100/?ats=successfactors) <br><sub>AI in description: data science, generative AI, AI agents</sub> | Deloitte | **Toronto** | Toronto, Canada | Summer 2027 | Yesterday |
 | [Analyst Intern - Regulatory &amp; Compliance Data &amp; Technology Enablement, Summer 2027](https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Regulatory-&-Compliance-Data-&-Technology-Enablement-Summer-2027-Toronto-ON-M5H-0A9/1461029100/?ats=successfactors) <br><sub>AI in description: machine learning, LLMs, RAG, embeddings, generative AI, AI agents</sub> | Deloitte | **Toronto** | Toronto, ON, Canada | Summer 2027 | Yesterday |
@@ -59,7 +63,6 @@ _Updated Saturday 26 December, 10:04 Eastern &middot; 190/197 sources healthy &m
 | [Data Analyst Co-op - AI Analytics, Automation, Summer 2027](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Data-Analyst-Treasury-Data--AI-Analytics--and-Automation--8-Months-_R-0000195931) | Royal Bank of Canada | **Toronto** | Toronto, ON, Canada | Summer 2027 | 5 days ago |
 | [2027 CFO, Summer AI &amp; Data Scientist Intern (12 Months)](https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-AI---Data-Scientist-Intern--12-Months-_R-0000194718) | Royal Bank of Canada | **Toronto** | TORONTO, Ontario, Canada | Summer 2027 | 9 days ago |
 | [AI Engineering Intern, Summer](https://synopsys.avature.net/careers/JobDetail/20043) | Synopsys | **Toronto** | Mississauga, Canada | Summer 2027 | 10 days ago |
-| [Intern – Tax, Treasury &amp; Risk Management Data Science &amp; Analytics](https://labcorp.wd1.myworkdayjobs.com/external/job/Burlington-NC/Intern---Tax--Treasury---Risk-Management-Data-Science---Analytics_2643722?utm_source=zapply) | LabCorp | **Toronto** | Burlington NC | - | 11 days ago |
 | [Machine Learning Research Intern](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/51d219e3-94fa-469e-a47a-5b5e485b9f81/application?embed=true) | Superhuman | **Toronto** | Toronto, ON, Canada, NYC | - | 11 days ago |
 | [AI Engineering Intern (Summer 2027)](https://synopsys.avature.net/careers/JobDetail/20043) | Synopsys | **Toronto** | Mississauga, ON | Summer 2027 | 11 days ago |
 | [AI Program Intern, Summer 2027](https://careersen-mackenzieinvestments.icims.com/jobs/6877/job?mobile=true&needsRedirect=false) | Mackenzie Investments | **Ontario** | Ontario, Canada | Summer 2027 | 11 days ago |
@@ -70,10 +73,11 @@ _Updated Saturday 26 December, 10:04 Eastern &middot; 190/197 sources healthy &m
 | [Engineering AI Development Intern](https://careers.celestica.com/job/Toronto-Student-Intern,-Engineering-AI-Development-ON/1460691233/?ats=successfactors) | Celestica | **Toronto** | Toronto, ON | - | 12 days ago |
 | [AI Agent Developer and Sales Enablement Intern (Summer 2027)](https://careers.celestica.com/job/Remote-Employee-Canada-Student-Intern,-AI-Agent-Developer-and-Sales-Enablement-ON/1460765233/?ats=successfactors) | Celestica | **Remote** | Remote, Canada | Summer 2027 | 12 days ago |
 
-### 💻 Software &amp; tech &middot; 69 roles &middot; last 7 days
+### 💻 Software &amp; tech &middot; 70 roles &middot; last 7 days
 
 | Role | Company | City | Location | Term | Posted |
 |---|---|---|---|---|---|
+| [Engineer Intern](https://brim.clearcompany.com/careers/jobs/f0d50b5e-c9ac-6ea3-a8f6-d55672ec547c/apply) | Brim Financial | **Remote** | Remote in Canada | - | **Today** |
 | [Rig Automation Software Engineer Intern, Summer](https://jobs.precisiondrilling.com/job/Nisku-Software-Engineering-Intern-AB-T9E-7Z4/1458747500/?ats=successfactors) | Precision Drilling Corporation | **Canada** | Nisku, Canada | Summer 2027 | **Today** |
 | [Software Engineering Intern, Summer 2027](https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Qu%C3%A9b-H3B-2M9/608484517/?ats=successfactors) | Canadian National Railway | **Canada** | Canada | Summer 2027 | **Today** |
 | [Software Engineer Intern](https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Qu%C3%A9b-H3B-2M9/608952517/?ats=successfactors) | Canadian National Railway | **Canada** | Canada | - | **Today** |
@@ -269,13 +273,14 @@ _Updated Saturday 26 December, 10:04 Eastern &middot; 190/197 sources healthy &m
 | Acceldata \[lever\] | 41 | ok |
 | Accenture \[workday\] | 186 | ok |
 | Ada \[greenhouse\] | - | **empty** |
+| Aecon Group \[successfactors\] | 300 | ok |
 | Aerospace Corporation \[oracle\] | 398 | ok |
 | Affirm \[greenhouse\] | 202 | ok |
 | Airbnb \[greenhouse\] | 198 | ok |
 | Altera \[workday\] | 179 | ok |
 | Amazon \[amazon\] | 151 | ok |
-| American Express \[oracle\] | 210 | ok |
-| Anthropic \[greenhouse\] | 736 | ok |
+| American Express \[oracle\] | 209 | ok |
+| Anthropic \[greenhouse\] | 738 | ok |
 | Aptiv \[workday\] | 25 | ok |
 | Astera Labs \[greenhouse\] | 66 | ok |
 | AtkinsRéalis \[workday\] | 526 | ok |
@@ -301,7 +306,7 @@ _Updated Saturday 26 December, 10:04 Eastern &middot; 190/197 sources healthy &m
 | Cerebras \[ashby\] | 109 | ok |
 | Chubb \[oracle\] | 349 | ok |
 | Ciena \[workday\] | 68 | ok |
-| Cisco \[html\] | 47 | ok |
+| Cisco \[html\] | 48 | ok |
 | City of Woodstock \[jazzhr\] | 20 | ok |
 | Clearco \[ashby\] | 3 | ok |
 | Clutch Canada \[greenhouse\] | 73 | ok |
@@ -330,7 +335,7 @@ _Updated Saturday 26 December, 10:04 Eastern &middot; 190/197 sources healthy &m
 | Georgian Partners Growth \[ashby\] | 3 | ok |
 | Geotab \[greenhouse\] | 65 | ok |
 | GitLab \[greenhouse\] | 246 | ok |
-| Golden Ventures \[consider\] | 569 | ok |
+| Golden Ventures \[consider\] | 638 | ok |
 | Hitachi Energy \[workday\] | 135 | ok |
 | Hitachi \[workday\] | 134 | ok |
 | Honeywell Aerospace \[oracle\] | 398 | ok |
@@ -371,12 +376,12 @@ _Updated Saturday 26 December, 10:04 Eastern &middot; 190/197 sources healthy &m
 | MongoDB \[greenhouse\] | 441 | ok |
 | NAV CANADA \[workday\] | 24 | ok |
 | Neo Financial \[ashby\] | 53 | ok |
-| New-Grad-Positions \[tracker\] | 3241 | ok |
+| New-Grad-Positions \[tracker\] | 3383 | ok |
 | Nokia \[oracle\] | 25 | ok |
 | Nuclear Promise X \[ashby\] | 26 | ok |
 | Nvidia \[workday\] | 18 | ok |
 | OLG \[workday\] | 1 | ok |
-| Okta \[greenhouse\] | 314 | ok |
+| Okta \[greenhouse\] | 313 | ok |
 | Ontario Power Generation \[html\] | 15 | ok |
 | OpenAI \[ashby\] | 878 | ok |
 | PagerDuty \[greenhouse\] | 47 | ok |
@@ -401,14 +406,14 @@ _Updated Saturday 26 December, 10:04 Eastern &middot; 190/197 sources healthy &m
 | Rockwell Automation \[workday\] | 3 | ok |
 | Rodan Energy Solutions \[jazzhr\] | 14 | ok |
 | Rogers \[successfactors:co-op\] | - | **empty** |
-| Rogers \[successfactors\] | 104 | ok |
+| Rogers \[successfactors\] | 105 | ok |
 | Royal Bank of Canada \[workday:ExternalPrivatePostingStudents\] | 61 | ok |
 | Royal Bank of Canada \[workday:rbcglobal1\] | 434 | ok |
 | Royal Bank of Canada \[workday\] | 204 | ok |
 | Ryan \[workday\] | 14 | ok |
 | S&amp;P Global \[workday\] | 20 | ok |
 | SOTI \[workday\] | 19 | ok |
-| Samsara \[greenhouse\] | 312 | ok |
+| Samsara \[greenhouse\] | 313 | ok |
 | Scale AI \[greenhouse\] | 145 | ok |
 | Scotiabank \[successfactors:co-op\] | 39 | ok |
 | Scotiabank \[successfactors\] | 39 | ok |
@@ -425,7 +430,7 @@ _Updated Saturday 26 December, 10:04 Eastern &middot; 190/197 sources healthy &m
 | StackAdapt \[greenhouse\] | 68 | ok |
 | Stantec \[oracle\] | 273 | ok |
 | Stripe \[greenhouse\] | 721 | ok |
-| Summer2027-Internships \[tracker\] | 5576 | ok |
+| Summer2027-Internships \[tracker\] | 5696 | ok |
 | Sun Life \[workday:Campus\] | 10 | ok |
 | Sun Life \[workday\] | 96 | ok |
 | TD Synnex \[workday\] | 16 | ok |
@@ -451,12 +456,12 @@ _Updated Saturday 26 December, 10:04 Eastern &middot; 190/197 sources healthy &m
 | Xanadu \[jazzhr\] | 1 | ok |
 | Yotta Labs \[ashby\] | 4 | ok |
 | ecobee \[html\] | 26 | ok |
-| speedyapply-AI-2027 \[tracker\] | 810 | ok |
-| speedyapply-SWE-2027 \[tracker\] | 679 | ok |
-| vansh-Summer2027 \[tracker\] | 3087 | ok |
+| speedyapply-AI-2027 \[tracker\] | 807 | ok |
+| speedyapply-SWE-2027 \[tracker\] | 670 | ok |
+| vansh-Summer2027 \[tracker\] | 3098 | ok |
 | zapply-Internships-2027 \[tracker\] | 600 | ok |
 
-_Plus 153 boards discovered from Canadian postings: 152 ok, 1 failing, 37 promoted, 111 demoted._
+_Plus 153 boards discovered from Canadian postings: 152 ok, 1 failing, 38 promoted, 115 demoted._
 
 <!-- radar:listings:end -->
 
