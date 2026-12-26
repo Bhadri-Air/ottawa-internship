@@ -37,7 +37,7 @@ Everything between the markers is generated. Don't edit it by hand.
 
 <!-- radar:listings:start -->
 
-_Updated Saturday 26 December, 15:18 Eastern &middot; 191/198 sources healthy &middot; AI/ML last 14 days, others last 7 days, newest first._
+_Updated Saturday 26 December, 18:51 Eastern &middot; 191/198 sources healthy &middot; AI/ML last 14 days, others last 7 days, newest first._
 
 ### 🤖 AI/ML &middot; 29 roles &middot; last 14 days
 
@@ -282,7 +282,7 @@ _Updated Saturday 26 December, 15:18 Eastern &middot; 191/198 sources healthy &m
 | American Express \[oracle\] | 209 | ok |
 | Anthropic \[greenhouse\] | 738 | ok |
 | Aptiv \[workday\] | 25 | ok |
-| Astera Labs \[greenhouse\] | 66 | ok |
+| Astera Labs \[greenhouse\] | 65 | ok |
 | AtkinsRéalis \[workday\] | 526 | ok |
 | Autodesk \[eightfold\] | 78 | ok |
 | Autodesk \[workday:uni\] | - | **empty** |
@@ -304,9 +304,9 @@ _Updated Saturday 26 December, 15:18 Eastern &middot; 191/198 sources healthy &m
 | Capital One \[workday\] | 506 | ok |
 | Celestica \[successfactors\] | 73 | ok |
 | Cerebras \[ashby\] | 109 | ok |
-| Chubb \[oracle\] | 349 | ok |
+| Chubb \[oracle\] | 350 | ok |
 | Ciena \[workday\] | 68 | ok |
-| Cisco \[html\] | 48 | ok |
+| Cisco \[html\] | 47 | ok |
 | City of Woodstock \[jazzhr\] | 20 | ok |
 | Clearco \[ashby\] | 3 | ok |
 | Clutch Canada \[greenhouse\] | 73 | ok |
@@ -376,7 +376,7 @@ _Updated Saturday 26 December, 15:18 Eastern &middot; 191/198 sources healthy &m
 | MongoDB \[greenhouse\] | 441 | ok |
 | NAV CANADA \[workday\] | 24 | ok |
 | Neo Financial \[ashby\] | 53 | ok |
-| New-Grad-Positions \[tracker\] | 3383 | ok |
+| New-Grad-Positions \[tracker\] | 3385 | ok |
 | Nokia \[oracle\] | 25 | ok |
 | Nuclear Promise X \[ashby\] | 26 | ok |
 | Nvidia \[workday\] | 18 | ok |
@@ -430,7 +430,7 @@ _Updated Saturday 26 December, 15:18 Eastern &middot; 191/198 sources healthy &m
 | StackAdapt \[greenhouse\] | 68 | ok |
 | Stantec \[oracle\] | 273 | ok |
 | Stripe \[greenhouse\] | 721 | ok |
-| Summer2027-Internships \[tracker\] | 5696 | ok |
+| Summer2027-Internships \[tracker\] | 5704 | ok |
 | Sun Life \[workday:Campus\] | 10 | ok |
 | Sun Life \[workday\] | 96 | ok |
 | TD Synnex \[workday\] | 16 | ok |
@@ -458,10 +458,10 @@ _Updated Saturday 26 December, 15:18 Eastern &middot; 191/198 sources healthy &m
 | ecobee \[html\] | 26 | ok |
 | speedyapply-AI-2027 \[tracker\] | 807 | ok |
 | speedyapply-SWE-2027 \[tracker\] | 670 | ok |
-| vansh-Summer2027 \[tracker\] | 3098 | ok |
+| vansh-Summer2027 \[tracker\] | 3109 | ok |
 | zapply-Internships-2027 \[tracker\] | 600 | ok |
 
-_Plus 153 boards discovered from Canadian postings: 152 ok, 1 failing, 38 promoted, 115 demoted._
+_Plus 153 boards discovered from Canadian postings: 152 ok, 1 failing, 38 promoted, 116 demoted._
 
 <!-- radar:listings:end -->
 
