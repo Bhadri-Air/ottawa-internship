@@ -8,6 +8,7 @@ normal run or ``--seed``, never by ``--check``.
 AUTO_COMPANIES: list[dict] = [
     {'name': 'Acceldata', 'platform': 'lever', 'token': 'acceldata', 'ai_native': False},
     {'name': 'Accenture', 'platform': 'workday', 'token': 'https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/AccentureCareers/jobs', 'ai_native': False},
+    {'name': 'Aecon Group', 'platform': 'successfactors', 'token': 'https://jobs.aecon.com/search/?q=&locationsearch=Ontario', 'ai_native': False},
     {'name': 'Aerospace Corporation', 'platform': 'oracle', 'token': 'https://icfcjb.fa.ocs.oraclecloud.com|CX_4001', 'ai_native': False},
     {'name': 'Altera', 'platform': 'workday', 'token': 'https://altera.wd1.myworkdayjobs.com/wday/cxs/altera/altera/jobs', 'ai_native': False},
     {'name': 'American Express', 'platform': 'oracle', 'token': 'https://egug.fa.us2.oraclecloud.com|CX_1', 'ai_native': False},
@@ -34,7 +35,6 @@ AUTO_COMPANIES: list[dict] = [
     {'name': 'Equitable Bank', 'platform': 'lever', 'token': 'eqbank', 'ai_native': False},
     {'name': 'Foresters Financial', 'platform': 'workday', 'token': 'https://foresters.wd3.myworkdayjobs.com/wday/cxs/foresters/ForestersFinancialCareers/jobs', 'ai_native': False},
     {'name': 'Gastronomous Technologies', 'platform': 'breezy', 'token': 'gastronomous-technologies-inc', 'ai_native': False},
-    {'name': 'GE Vernova', 'platform': 'workday', 'token': 'https://gevernova.wd5.myworkdayjobs.com/wday/cxs/gevernova/only_confidential_executive_recruiting/jobs', 'ai_native': False},
     {'name': 'Georgian Partners Growth', 'platform': 'ashby', 'token': 'georgian', 'ai_native': False},
     {'name': 'Hitachi', 'platform': 'workday', 'token': 'https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/jobs', 'ai_native': False},
     {'name': 'Honeywell Aerospace', 'platform': 'oracle', 'token': 'https://icfcjb.fa.ocs.oraclecloud.com|Aerospace', 'ai_native': False},
