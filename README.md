@@ -37,7 +37,7 @@ Everything between the markers is generated. Don't edit it by hand.
 
 <!-- radar:listings:start -->
 
-_Updated Sunday 27 December, 00:53 Eastern &middot; 190/198 sources healthy &middot; AI/ML last 14 days, others last 7 days, newest first._
+_Updated Sunday 27 December, 10:31 Eastern &middot; 191/198 sources healthy &middot; AI/ML last 14 days, others last 7 days, newest first._
 
 ### 🤖 AI/ML &middot; 29 roles &middot; last 14 days
 
@@ -264,7 +264,6 @@ _Updated Sunday 27 December, 00:53 Eastern &middot; 190/198 sources healthy &mid
 |---|---|---|
 | AMD \[jibe\] | - | **FAIL** ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceede |
 | Aon \[jibe\] | - | **FAIL** JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
-| Celestica \[successfactors\] | 73 | **FAIL** ConnectTimeout: HTTPSConnectionPool(host='careers.celestica.com', port=443): Max retries e |
 | Kinaxis \[icims\] | - | **FAIL** ConnectionError: HTTPSConnectionPool(host='careers-kinaxis.icims.com', port=443): Max retr |
 | Kinaxis \[jibe\] | - | **FAIL** ConnectTimeout: HTTPSConnectionPool(host='kinaxis.jibeapply.com', port=443): Max retries e |
 | Mackenzie Investments \[icims\] | - | **FAIL** ConnectionError: HTTPSConnectionPool(host='careersen-mackenzieinvestments.icims.com', port |
@@ -279,8 +278,8 @@ _Updated Sunday 27 December, 00:53 Eastern &middot; 190/198 sources healthy &mid
 | Affirm \[greenhouse\] | 202 | ok |
 | Airbnb \[greenhouse\] | 198 | ok |
 | Altera \[workday\] | 179 | ok |
-| Amazon \[amazon\] | 151 | ok |
-| American Express \[oracle\] | 209 | ok |
+| Amazon \[amazon\] | 150 | ok |
+| American Express \[oracle\] | 208 | ok |
 | Anthropic \[greenhouse\] | 738 | ok |
 | Aptiv \[workday\] | 25 | ok |
 | Astera Labs \[greenhouse\] | 65 | ok |
@@ -291,7 +290,7 @@ _Updated Sunday 27 December, 00:53 Eastern &middot; 190/198 sources healthy &mid
 | BDO Canada \[workday\] | 189 | ok |
 | BGIS \[oracle\] | 273 | ok |
 | BMO \[workday\] | 418 | ok |
-| Bank of Montreal \[workday:Privileged\] | 58 | ok |
+| Bank of Montreal \[workday:Privileged\] | 52 | ok |
 | Bank of Montreal \[workday\] | 5 | ok |
 | BenchSci \[lever\] | - | **empty** |
 | BiblioCommons \[workday\] | 4 | ok |
@@ -300,9 +299,10 @@ _Updated Sunday 27 December, 00:53 Eastern &middot; 190/198 sources healthy &mid
 | Bree \[ashby\] | 11 | ok |
 | Brookfield \[workday\] | 6 | ok |
 | CIBC \[workday:campus\] | 10 | ok |
-| CIBC \[workday\] | 373 | ok |
+| CIBC \[workday\] | 372 | ok |
 | Canadian-Tech-Internships-2027 \[tracker\] | 222 | ok |
 | Capital One \[workday\] | 505 | ok |
+| Celestica \[successfactors\] | 73 | ok |
 | Cerebras \[ashby\] | 109 | ok |
 | Chubb \[oracle\] | 350 | ok |
 | Ciena \[workday\] | 68 | ok |
@@ -335,10 +335,10 @@ _Updated Sunday 27 December, 00:53 Eastern &middot; 190/198 sources healthy &mid
 | Georgian Partners Growth \[ashby\] | 3 | ok |
 | Geotab \[greenhouse\] | 65 | ok |
 | GitLab \[greenhouse\] | 246 | ok |
-| Golden Ventures \[consider\] | 638 | ok |
+| Golden Ventures \[consider\] | 569 | ok |
 | Hitachi Energy \[workday\] | 135 | ok |
 | Hitachi \[workday\] | 134 | ok |
-| Honeywell Aerospace \[oracle\] | 397 | ok |
+| Honeywell Aerospace \[oracle\] | 399 | ok |
 | Hootsuite \[greenhouse\] | 21 | ok |
 | Hopper \[ashby\] | 65 | ok |
 | Huawei \[recruitee\] | 186 | ok |
@@ -346,7 +346,7 @@ _Updated Sunday 27 December, 00:53 Eastern &middot; 190/198 sources healthy &mid
 | Ideogram \[ashby\] | 2 | ok |
 | Inovia \[getro\] | 385 | ok |
 | Instacart \[greenhouse\] | 67 | ok |
-| Intel \[workday\] | 595 | ok |
+| Intel \[workday\] | 594 | ok |
 | Intercept \[bamboohr\] | 7 | ok |
 | Jobber \[ashby\] | 45 | ok |
 | Jonas Software \[workday\] | 59 | ok |
@@ -376,7 +376,7 @@ _Updated Sunday 27 December, 00:53 Eastern &middot; 190/198 sources healthy &mid
 | MongoDB \[greenhouse\] | 441 | ok |
 | NAV CANADA \[workday\] | 24 | ok |
 | Neo Financial \[ashby\] | 53 | ok |
-| New-Grad-Positions \[tracker\] | 3410 | ok |
+| New-Grad-Positions \[tracker\] | 3413 | ok |
 | Nokia \[oracle\] | 25 | ok |
 | Nuclear Promise X \[ashby\] | 26 | ok |
 | Nvidia \[workday\] | 18 | ok |
@@ -396,12 +396,12 @@ _Updated Sunday 27 December, 00:53 Eastern &middot; 190/198 sources healthy &mid
 | Qualcomm \[eightfold\] | 29 | ok |
 | Quora \[ashby\] | 6 | ok |
 | RSM \[workday\] | 90 | ok |
-| Rally Assets \[bamboohr\] | 4 | ok |
+| Rally Assets \[bamboohr\] | 3 | ok |
 | Ramp \[ashby\] | 178 | ok |
 | Reddit \[greenhouse\] | 170 | ok |
 | Revvity \[workday\] | 1 | ok |
 | Rivian and Volkswagen Group Technologies \[ashby\] | 163 | ok |
-| Robinhood \[greenhouse\] | 217 | ok |
+| Robinhood \[greenhouse\] | 218 | ok |
 | Rockwell Automation \[workday:External\_Rockwell\_Automation\] | 17 | ok |
 | Rockwell Automation \[workday\] | 3 | ok |
 | Rodan Energy Solutions \[jazzhr\] | 14 | ok |
@@ -413,7 +413,7 @@ _Updated Sunday 27 December, 00:53 Eastern &middot; 190/198 sources healthy &mid
 | Ryan \[workday\] | 14 | ok |
 | S&amp;P Global \[workday\] | 21 | ok |
 | SOTI \[workday\] | 19 | ok |
-| Samsara \[greenhouse\] | 289 | ok |
+| Samsara \[greenhouse\] | 319 | ok |
 | Scale AI \[greenhouse\] | 150 | ok |
 | Scotiabank \[successfactors:co-op\] | 39 | ok |
 | Scotiabank \[successfactors\] | 39 | ok |
@@ -429,8 +429,8 @@ _Updated Sunday 27 December, 00:53 Eastern &middot; 190/198 sources healthy &mid
 | Spaceium \[greenhouse\] | 11 | ok |
 | StackAdapt \[greenhouse\] | 68 | ok |
 | Stantec \[oracle\] | 273 | ok |
-| Stripe \[greenhouse\] | 721 | ok |
-| Summer2027-Internships \[tracker\] | 5716 | ok |
+| Stripe \[greenhouse\] | 722 | ok |
+| Summer2027-Internships \[tracker\] | 5724 | ok |
 | Sun Life \[workday:Campus\] | 10 | ok |
 | Sun Life \[workday\] | 96 | ok |
 | TD Synnex \[workday\] | 16 | ok |
@@ -458,10 +458,10 @@ _Updated Sunday 27 December, 00:53 Eastern &middot; 190/198 sources healthy &mid
 | ecobee \[html\] | 26 | ok |
 | speedyapply-AI-2027 \[tracker\] | 807 | ok |
 | speedyapply-SWE-2027 \[tracker\] | 670 | ok |
-| vansh-Summer2027 \[tracker\] | 3115 | ok |
+| vansh-Summer2027 \[tracker\] | 3118 | ok |
 | zapply-Internships-2027 \[tracker\] | 600 | ok |
 
-_Plus 153 boards discovered from Canadian postings: 150 ok, 3 failing, 38 promoted, 116 demoted._
+_Plus 152 boards discovered from Canadian postings: 152 ok, 38 promoted, 116 demoted._
 
 <!-- radar:listings:end -->
 
