@@ -21,7 +21,7 @@ AUTO_COMPANIES: list[dict] = [
     {'name': 'BDO Canada', 'platform': 'workday', 'token': 'https://bdo.wd3.myworkdayjobs.com/wday/cxs/bdo/BDO/jobs', 'ai_native': False},
     {'name': 'BiblioCommons', 'platform': 'workday', 'token': 'https://volarisgroup.wd3.myworkdayjobs.com/wday/cxs/volarisgroup/BiblioCommons/jobs', 'ai_native': False},
     {'name': 'Bird Construction', 'platform': 'workday', 'token': 'https://bird.wd3.myworkdayjobs.com/wday/cxs/bird/BirdConstructionCareers/jobs', 'ai_native': False},
-    {'name': 'BitGo', 'platform': 'greenhouse', 'token': 'bitgowinter2027', 'ai_native': False},
+    {'name': 'Brookfield', 'platform': 'workday', 'token': 'https://brookfield.wd5.myworkdayjobs.com/wday/cxs/brookfield/brookfieldprivate/jobs', 'ai_native': False},
     {'name': 'Capital One', 'platform': 'workday', 'token': 'https://capitalone.wd12.myworkdayjobs.com/wday/cxs/capitalone/Capital_One/jobs', 'ai_native': False},
     {'name': 'Celestica', 'platform': 'successfactors', 'token': 'https://careers.celestica.com/search/?q=&locationsearch=Ontario', 'ai_native': False},
     {'name': 'Chubb', 'platform': 'oracle', 'token': 'https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com|CX_2001', 'ai_native': False},
