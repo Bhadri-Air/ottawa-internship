@@ -37,7 +37,7 @@ Everything between the markers is generated. Don't edit it by hand.
 
 <!-- radar:listings:start -->
 
-_Updated Saturday 02 January, 01:20 Eastern &middot; 195/202 sources healthy &middot; AI/ML last 14 days, others last 7 days, newest first._
+_Updated Saturday 02 January, 10:30 Eastern &middot; 195/202 sources healthy &middot; AI/ML last 14 days, others last 7 days, newest first._
 
 ### 🤖 AI/ML &middot; 23 roles &middot; last 14 days
 
@@ -67,7 +67,7 @@ _Updated Saturday 02 January, 01:20 Eastern &middot; 195/202 sources healthy &mi
 | [2027 CAE, Summer GenAI Engineer Co-op (4 months)](https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CAE--Summer-GenAI-Engineer-Co-op--4-months-_R-0000195701) | Royal Bank of Canada | **Toronto** | TORONTO, Ontario, Canada | Summer 2027 | 12 days ago |
 | [Data Analyst Co-op - AI Analytics, Automation, Summer 2027](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Data-Analyst-Treasury-Data--AI-Analytics--and-Automation--8-Months-_R-0000195931) | Royal Bank of Canada | **Toronto** | Toronto, ON, Canada | Summer 2027 | 12 days ago |
 
-### 💻 Software &amp; tech &middot; 43 roles &middot; last 7 days
+### 💻 Software &amp; tech &middot; 28 roles &middot; last 7 days
 
 | Role | Company | City | Location | Term | Posted |
 |---|---|---|---|---|---|
@@ -99,23 +99,8 @@ _Updated Saturday 02 January, 01:20 Eastern &middot; 195/202 sources healthy &mi
 | [Cloud Business &amp; Strategy Analytics Analyst Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Cloud-Business---Strategy-Analytics-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031621-2) | Bank of Montreal | **Toronto** | Toronto, ON, Canada | Summer 2027 | 6 days ago |
 | [Data Analyst Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Data-Analyst-Intern--Summer-2027--Co-op-Internship----4-months_R260032707-2) | Bank of Montreal | **Toronto** | Toronto, ON, Canada | Summer 2027 | 6 days ago |
 | [Engineer Intern](https://brim.clearcompany.com/careers/jobs/f0d50b5e-c9ac-6ea3-a8f6-d55672ec547c/apply) | Brim Financial | **Remote** | Remote in Canada | - | 7 days ago |
-| [Rig Automation Software Engineer Intern, Summer](https://jobs.precisiondrilling.com/job/Nisku-Software-Engineering-Intern-AB-T9E-7Z4/1458747500/?ats=successfactors) | Precision Drilling Corporation | **Canada** | Nisku, Canada | Summer 2027 | 7 days ago |
-| [Software Engineering Intern, Summer 2027](https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Qu%C3%A9b-H3B-2M9/608484517/?ats=successfactors) | Canadian National Railway | **Canada** | Canada | Summer 2027 | 7 days ago |
-| [Software Engineer Intern](https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Qu%C3%A9b-H3B-2M9/608952517/?ats=successfactors) | Canadian National Railway | **Canada** | Canada | - | 7 days ago |
-| [Onboard and Network Developer Intern, Summer 2027](https://careers.cn.ca/job/Montreal-Intern-Stage-Onboard-and-Network-Developer-D%C3%A9veloppeur-de-syst%C3%A8mes-de-bord-et-de-r%C3%A9seau-Qu%C3%A9b-H3B-2M9/608482517/?ats=successfactors) | Canadian National Railway | **Canada** | Canada | Summer 2027 | 7 days ago |
-| [Software Engineering Developer Intern, Summer 2027](https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Queb-H3B-2M9/608484617/?ats=successfactors) | Canadian National Railway | **Canada** | Canada | Summer 2027 | 7 days ago |
-| [Onboard and Network Developer Intern, Summer](https://careers.cn.ca/job/Montreal-Intern-Stage-Onboard-and-Network-Developer-D%C3%A9veloppeur-de-syst%C3%A8mes-de-bord-et-de-r%C3%A9seau-Qu%C3%A9b-H3B-2M9/608482517/?ats=successfactors) | Canadian National Railway | **Canada** | Canada | Summer 2027 | 7 days ago |
-| [Software Engineer Intern, Summer](https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Qu%C3%A9b-H3B-2M9/608952517/?ats=successfactors) | Canadian National Railway | **Canada** | Canada | Summer 2027 | 7 days ago |
-| [Software Engineering Developer Intern, Summer](https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Queb-H3B-2M9/608484617/?ats=successfactors) | Canadian National Railway | **Canada** | Canada | Summer 2027 | 7 days ago |
-| [Environmental Data Analytics and Dashboards Intern](https://careers.cn.ca/job/Toronto-Intern-Environmental-Data-Analytics-and-Dashboards-Indigenous-ON-L7J-2E6/609035917/?ats=successfactors) | Canadian National Railway | **Canada** | Canada | - | 7 days ago |
-| [Energy Management Intern - Network Operations](https://careers.cn.ca/job/Edmonton-Stage-Gestion-de-l'%C3%A9nergie-Exploitation-du-r%C3%A9seau-Autochtone-AB-T5L-4X7/609080417/?ats=successfactors) | Canadian National Railway | **Canada** | Canada | - | 7 days ago |
-| [Advanced Technology Engineering Intern](https://careers.cn.ca/job/Edmonton-Intern-Stage-Engineering-Advanced-Technology-Technologies-de-pointe-de-l'Ing%C3%A9nierie-AB-T5L-4X7/609217617/?ats=successfactors) | Canadian National Railway | **Canada** | Canada | - | 7 days ago |
-| [Engineering Intern](https://careers.cn.ca/job/Edmonton-Intern-Stage-Engineering-Advanced-Technology-Technologies-de-pointe-de-l'Ing%C3%A9nierie-AB-T5L-4X7/609217517/?ats=successfactors) | Canadian National Railway | **Canada** | Canada | - | 7 days ago |
-| [Railcar Productivity Intern - Network Operations, Summer 2027](https://careers.cn.ca/job/Edmonton-Intern-Productivit%C3%A9-des-wagons-Exploitation-du-r%C3%A9seau-AB-T5L-4X7/608465517/?ats=successfactors) | Canadian National Railway | **Canada** | Canada | Summer 2027 | 7 days ago |
-| [Engineering Advanced Technology Intern - Advanced Technology Engineering](https://careers.cn.ca/job/Homewood-Intern-Stage-Engineering-Advanced-Technology-Technologies-de-pointe-de-l'Ing%C3%A9nierie-IL-60430/609216617/?ats=successfactors) | Canadian National Railway | **Canada** | Canada | - | 7 days ago |
-| [GIS Analyst Co-op, Summer 2027](https://jobs.aecon.com/job/Toronto-GIS-Analyst-Co-op-ON/609253917/?ats=successfactors) | Aecon Group | **Toronto** | Toronto, ON, Canada | Summer 2027 | 7 days ago |
 
-<details><summary>Other fields &middot; 46 outside AI/ML</summary>
+<details><summary>Other fields &middot; 45 outside AI/ML</summary>
 
 | Role | Company | City | Location | Term | Posted |
 |---|---|---|---|---|---|
@@ -164,7 +149,6 @@ _Updated Saturday 02 January, 01:20 Eastern &middot; 195/202 sources healthy &mi
 | [Actuarial Analyst, Pricing, Summer 2027 (Co-op/Internship) - 4 months](https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Actuarial-Analyst--Pricing--Summer-2027--Co-op-Internship----4-months_R260034410) | BMO | **Toronto** | Toronto, ON, CAN | Summer 2027 | 5 days ago |
 | [Agile Center of Excellence Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Agile-Center-of-Excellence--Summer-2027--Co-op-Internship----4-Months_R260031148-1) | Bank of Montreal | **Toronto** | Toronto, ON, Canada | Summer 2027 | 6 days ago |
 | [Business Analyst Co-op Intern - Summer 2027, 4 Months, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Business-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031168-1) | Bank of Montreal | **Toronto** | Toronto, ON, Canada | Summer 2027 | 6 days ago |
-| [Market Analyst Automotive Intern, Summer 2027](https://careers.cn.ca/job/Troy-Intern-Stage-Market-Analyst-Automotive-Analyste-de-march%C3%A9-Automobile-MI-48083/608482217/?ats=successfactors) | Canadian National Railway | **Canada** | Canada | Summer 2027 | 7 days ago |
 
 </details>
 
@@ -189,11 +173,11 @@ _Updated Saturday 02 January, 01:20 Eastern &middot; 195/202 sources healthy &mi
 | Airbnb \[greenhouse\] | 197 | ok |
 | Altera \[workday\] | 176 | ok |
 | Amazon \[amazon\] | 151 | ok |
-| American Express \[oracle\] | 133 | ok |
+| American Express \[oracle\] | 132 | ok |
 | Anthropic \[greenhouse\] | 737 | ok |
 | Aptiv \[workday\] | 23 | ok |
 | Astera Labs \[greenhouse\] | 66 | ok |
-| AtkinsRéalis \[workday\] | 521 | ok |
+| AtkinsRéalis \[workday\] | 520 | ok |
 | Autodesk \[eightfold\] | 78 | ok |
 | Autodesk \[workday:uni\] | - | **empty** |
 | Autodesk \[workday\] | 3 | ok |
@@ -216,7 +200,7 @@ _Updated Saturday 02 January, 01:20 Eastern &middot; 195/202 sources healthy &mi
 | Cerebras \[ashby\] | 109 | ok |
 | Chubb \[oracle\] | 354 | ok |
 | Ciena \[workday\] | 68 | ok |
-| Cisco \[html\] | 48 | ok |
+| Cisco \[html\] | 47 | ok |
 | City of Woodstock \[jazzhr\] | 20 | ok |
 | Clearco \[ashby\] | 3 | ok |
 | Clutch Canada \[greenhouse\] | 74 | ok |
@@ -245,10 +229,10 @@ _Updated Saturday 02 January, 01:20 Eastern &middot; 195/202 sources healthy &mi
 | Georgian Partners Growth \[ashby\] | 3 | ok |
 | Geotab \[greenhouse\] | 65 | ok |
 | GitLab \[greenhouse\] | 240 | ok |
-| Golden Ventures \[consider\] | 611 | ok |
+| Golden Ventures \[consider\] | 564 | ok |
 | Hitachi Energy \[workday\] | 135 | ok |
 | Hitachi \[workday\] | 132 | ok |
-| Honeywell Aerospace \[oracle\] | 398 | ok |
+| Honeywell Aerospace \[oracle\] | 400 | ok |
 | Hootsuite \[greenhouse\] | 21 | ok |
 | Hopper \[ashby\] | 65 | ok |
 | Huawei \[recruitee\] | 188 | ok |
@@ -288,7 +272,7 @@ _Updated Saturday 02 January, 01:20 Eastern &middot; 195/202 sources healthy &mi
 | NAV CANADA \[workday\] | 15 | ok |
 | National Research Council Canada \[successfactors\] | 37 | ok |
 | Neo Financial \[ashby\] | 53 | ok |
-| New-Grad-Positions \[tracker\] | 3407 | ok |
+| New-Grad-Positions \[tracker\] | 3402 | ok |
 | Nokia \[oracle\] | 23 | ok |
 | Nuclear Promise X \[ashby\] | 26 | ok |
 | Nvidia \[workday\] | 19 | ok |
@@ -299,7 +283,7 @@ _Updated Saturday 02 January, 01:20 Eastern &middot; 195/202 sources healthy &mi
 | OpenAI \[ashby\] | 875 | ok |
 | PagerDuty \[greenhouse\] | 47 | ok |
 | Picton Mahoney Asset Management \[bamboohr\] | 22 | ok |
-| Pinterest \[greenhouse\] | 136 | ok |
+| Pinterest \[greenhouse\] | 135 | ok |
 | PlayStation Waterloo Co-Op \[greenhouse\] | 2 | ok |
 | Plusgrade \[workday\] | 20 | ok |
 | PointClickCare \[lever\] | 73 | ok |
@@ -319,14 +303,14 @@ _Updated Saturday 02 January, 01:20 Eastern &middot; 195/202 sources healthy &mi
 | Rockwell Automation \[workday\] | 3 | ok |
 | Rodan Energy Solutions \[jazzhr\] | 14 | ok |
 | Rogers \[successfactors:co-op\] | - | **empty** |
-| Rogers \[successfactors\] | 102 | ok |
+| Rogers \[successfactors\] | 103 | ok |
 | Royal Bank of Canada \[workday:ExternalPrivatePostingStudents\] | 44 | ok |
 | Royal Bank of Canada \[workday:rbcglobal1\] | 454 | ok |
 | Royal Bank of Canada \[workday\] | 196 | ok |
 | Ryan \[workday\] | 14 | ok |
 | S&amp;P Global \[workday\] | 15 | ok |
 | SOTI \[workday\] | 19 | ok |
-| Samsara \[greenhouse\] | 311 | ok |
+| Samsara \[greenhouse\] | 310 | ok |
 | Scale AI \[greenhouse\] | 152 | ok |
 | Scotiabank \[successfactors:co-op\] | 40 | ok |
 | Scotiabank \[successfactors\] | 39 | ok |
@@ -339,15 +323,15 @@ _Updated Saturday 02 January, 01:20 Eastern &middot; 195/202 sources healthy &mi
 | Signal 1 \[bamboohr\] | 10 | ok |
 | Snowflake \[ashby\] | 390 | ok |
 | Solink \[ashby\] | 19 | ok |
-| Spaceium \[greenhouse\] | 11 | ok |
+| Spaceium \[greenhouse\] | 10 | ok |
 | StackAdapt \[greenhouse\] | 69 | ok |
 | Stantec \[oracle\] | 273 | ok |
 | Stripe \[greenhouse\] | 716 | ok |
-| Summer2027-Internships \[tracker\] | 5763 | ok |
+| Summer2027-Internships \[tracker\] | 5752 | ok |
 | Sun Life \[workday:Campus\] | 8 | ok |
 | Sun Life \[workday\] | 99 | ok |
 | TD Synnex \[workday\] | 16 | ok |
-| TD \[workday\] | 518 | ok |
+| TD \[workday\] | 515 | ok |
 | TELUS \[successfactors:co-op\] | - | **empty** |
 | TELUS \[successfactors\] | 12 | ok |
 | TMX Group \[workday\] | 70 | ok |
@@ -372,7 +356,7 @@ _Updated Saturday 02 January, 01:20 Eastern &middot; 195/202 sources healthy &mi
 | ecobee \[html\] | 27 | ok |
 | speedyapply-AI-2027 \[tracker\] | 874 | ok |
 | speedyapply-SWE-2027 \[tracker\] | 724 | ok |
-| vansh-Summer2027 \[tracker\] | 3179 | ok |
+| vansh-Summer2027 \[tracker\] | 3177 | ok |
 | zapply-Internships-2027 \[tracker\] | 600 | ok |
 
 _Plus 165 boards discovered from Canadian postings: 165 ok, 48 promoted, 119 demoted._
