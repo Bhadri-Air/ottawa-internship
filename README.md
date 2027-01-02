@@ -37,7 +37,7 @@ Everything between the markers is generated. Don't edit it by hand.
 
 <!-- radar:listings:start -->
 
-_Updated Saturday 02 January, 10:30 Eastern &middot; 195/202 sources healthy &middot; AI/ML last 14 days, others last 7 days, newest first._
+_Updated Saturday 02 January, 15:55 Eastern &middot; 195/202 sources healthy &middot; AI/ML last 14 days, others last 7 days, newest first._
 
 ### 🤖 AI/ML &middot; 23 roles &middot; last 14 days
 
@@ -67,7 +67,7 @@ _Updated Saturday 02 January, 10:30 Eastern &middot; 195/202 sources healthy &mi
 | [2027 CAE, Summer GenAI Engineer Co-op (4 months)](https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CAE--Summer-GenAI-Engineer-Co-op--4-months-_R-0000195701) | Royal Bank of Canada | **Toronto** | TORONTO, Ontario, Canada | Summer 2027 | 12 days ago |
 | [Data Analyst Co-op - AI Analytics, Automation, Summer 2027](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Data-Analyst-Treasury-Data--AI-Analytics--and-Automation--8-Months-_R-0000195931) | Royal Bank of Canada | **Toronto** | Toronto, ON, Canada | Summer 2027 | 12 days ago |
 
-### 💻 Software &amp; tech &middot; 28 roles &middot; last 7 days
+### 💻 Software &amp; tech &middot; 27 roles &middot; last 7 days
 
 | Role | Company | City | Location | Term | Posted |
 |---|---|---|---|---|---|
@@ -98,7 +98,6 @@ _Updated Saturday 02 January, 10:30 Eastern &middot; 195/202 sources healthy &mi
 | [Junior Mainframe Developer Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Junior-Mainframe-Developer--Summer-2027--Co-op-Internship----4-Months_R260031620-2) | Bank of Montreal | **Toronto** | Toronto, ON, Canada | Summer 2027 | 6 days ago |
 | [Cloud Business &amp; Strategy Analytics Analyst Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Cloud-Business---Strategy-Analytics-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031621-2) | Bank of Montreal | **Toronto** | Toronto, ON, Canada | Summer 2027 | 6 days ago |
 | [Data Analyst Co-op Intern, Summer 2027](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Data-Analyst-Intern--Summer-2027--Co-op-Internship----4-months_R260032707-2) | Bank of Montreal | **Toronto** | Toronto, ON, Canada | Summer 2027 | 6 days ago |
-| [Engineer Intern](https://brim.clearcompany.com/careers/jobs/f0d50b5e-c9ac-6ea3-a8f6-d55672ec547c/apply) | Brim Financial | **Remote** | Remote in Canada | - | 7 days ago |
 
 <details><summary>Other fields &middot; 45 outside AI/ML</summary>
 
@@ -174,7 +173,7 @@ _Updated Saturday 02 January, 10:30 Eastern &middot; 195/202 sources healthy &mi
 | Altera \[workday\] | 176 | ok |
 | Amazon \[amazon\] | 151 | ok |
 | American Express \[oracle\] | 132 | ok |
-| Anthropic \[greenhouse\] | 737 | ok |
+| Anthropic \[greenhouse\] | 738 | ok |
 | Aptiv \[workday\] | 23 | ok |
 | Astera Labs \[greenhouse\] | 66 | ok |
 | AtkinsRéalis \[workday\] | 520 | ok |
@@ -194,7 +193,7 @@ _Updated Saturday 02 January, 10:30 Eastern &middot; 195/202 sources healthy &mi
 | Brookfield \[workday\] | 5 | ok |
 | CIBC \[workday:campus\] | 7 | ok |
 | CIBC \[workday\] | 338 | ok |
-| Canadian-Tech-Internships-2027 \[tracker\] | 258 | ok |
+| Canadian-Tech-Internships-2027 \[tracker\] | 255 | ok |
 | Capital One \[workday\] | 497 | ok |
 | Celestica \[successfactors\] | 72 | ok |
 | Cerebras \[ashby\] | 109 | ok |
@@ -213,7 +212,7 @@ _Updated Saturday 02 January, 10:30 Eastern &middot; 195/202 sources healthy &mi
 | Deep Genomics \[lever\] | - | **empty** |
 | Definity Financial \[oracle\] | 31 | ok |
 | DoorDash \[greenhouse\] | 34 | ok |
-| Dropbox \[greenhouse\] | 88 | ok |
+| Dropbox \[greenhouse\] | 87 | ok |
 | Eaton \[eightfold\] | 42 | ok |
 | Elastic \[greenhouse\] | 293 | ok |
 | Entrust \[workday\] | 8 | ok |
@@ -229,10 +228,10 @@ _Updated Saturday 02 January, 10:30 Eastern &middot; 195/202 sources healthy &mi
 | Georgian Partners Growth \[ashby\] | 3 | ok |
 | Geotab \[greenhouse\] | 65 | ok |
 | GitLab \[greenhouse\] | 240 | ok |
-| Golden Ventures \[consider\] | 564 | ok |
+| Golden Ventures \[consider\] | 615 | ok |
 | Hitachi Energy \[workday\] | 135 | ok |
 | Hitachi \[workday\] | 132 | ok |
-| Honeywell Aerospace \[oracle\] | 400 | ok |
+| Honeywell Aerospace \[oracle\] | 398 | ok |
 | Hootsuite \[greenhouse\] | 21 | ok |
 | Hopper \[ashby\] | 65 | ok |
 | Huawei \[recruitee\] | 188 | ok |
@@ -272,7 +271,7 @@ _Updated Saturday 02 January, 10:30 Eastern &middot; 195/202 sources healthy &mi
 | NAV CANADA \[workday\] | 15 | ok |
 | National Research Council Canada \[successfactors\] | 37 | ok |
 | Neo Financial \[ashby\] | 53 | ok |
-| New-Grad-Positions \[tracker\] | 3402 | ok |
+| New-Grad-Positions \[tracker\] | 3403 | ok |
 | Nokia \[oracle\] | 23 | ok |
 | Nuclear Promise X \[ashby\] | 26 | ok |
 | Nvidia \[workday\] | 19 | ok |
@@ -310,7 +309,7 @@ _Updated Saturday 02 January, 10:30 Eastern &middot; 195/202 sources healthy &mi
 | Ryan \[workday\] | 14 | ok |
 | S&amp;P Global \[workday\] | 15 | ok |
 | SOTI \[workday\] | 19 | ok |
-| Samsara \[greenhouse\] | 310 | ok |
+| Samsara \[greenhouse\] | 309 | ok |
 | Scale AI \[greenhouse\] | 152 | ok |
 | Scotiabank \[successfactors:co-op\] | 40 | ok |
 | Scotiabank \[successfactors\] | 39 | ok |
@@ -327,7 +326,7 @@ _Updated Saturday 02 January, 10:30 Eastern &middot; 195/202 sources healthy &mi
 | StackAdapt \[greenhouse\] | 69 | ok |
 | Stantec \[oracle\] | 273 | ok |
 | Stripe \[greenhouse\] | 716 | ok |
-| Summer2027-Internships \[tracker\] | 5752 | ok |
+| Summer2027-Internships \[tracker\] | 5753 | ok |
 | Sun Life \[workday:Campus\] | 8 | ok |
 | Sun Life \[workday\] | 99 | ok |
 | TD Synnex \[workday\] | 16 | ok |
@@ -354,9 +353,9 @@ _Updated Saturday 02 January, 10:30 Eastern &middot; 195/202 sources healthy &mi
 | Xanadu \[jazzhr\] | 1 | ok |
 | Yotta Labs \[ashby\] | 4 | ok |
 | ecobee \[html\] | 27 | ok |
-| speedyapply-AI-2027 \[tracker\] | 874 | ok |
-| speedyapply-SWE-2027 \[tracker\] | 724 | ok |
-| vansh-Summer2027 \[tracker\] | 3177 | ok |
+| speedyapply-AI-2027 \[tracker\] | 871 | ok |
+| speedyapply-SWE-2027 \[tracker\] | 722 | ok |
+| vansh-Summer2027 \[tracker\] | 3176 | ok |
 | zapply-Internships-2027 \[tracker\] | 600 | ok |
 
 _Plus 165 boards discovered from Canadian postings: 165 ok, 48 promoted, 119 demoted._
